@@ -1,0 +1,80 @@
+[
+  {
+    "model": "DINO P0 cov100",
+    "input": "224 RGB + agent xy/vx/vy",
+    "history": "1 initial observation",
+    "frameskip": 5,
+    "horizon": 5,
+    "control_steps": 25,
+    "planner": "native CEM posterior 32/300 subsample",
+    "samples": 300,
+    "elites": 30,
+    "iterations": "1..30, real-simulator mean early stop",
+    "execution": "single open-loop replay per candidate"
+  },
+  {
+    "model": "Stage C cov100",
+    "input": "224 RGB + agent proprio",
+    "history": "1 initial observation",
+    "frameskip": 5,
+    "horizon": 5,
+    "control_steps": 25,
+    "planner": "model-only CEM",
+    "samples": 300,
+    "elites": 30,
+    "iterations": 30,
+    "execution": "25 controls once"
+  },
+  {
+    "model": "W5 DINO",
+    "input": "224 RGB + agent proprio",
+    "history": "native one-frame planning",
+    "frameskip": 5,
+    "horizon": 5,
+    "control_steps": "<=75",
+    "planner": "native CEM + simulator mean early stop",
+    "samples": 300,
+    "elites": 30,
+    "iterations": "<=30",
+    "execution": "25 controls/replan, <=3 rounds"
+  },
+  {
+    "model": "W5 LeWM",
+    "input": "224 RGB, native CLS",
+    "history": "recorded planning history=1",
+    "frameskip": 5,
+    "horizon": 5,
+    "control_steps": "<=75 with success stop",
+    "planner": "native CEM",
+    "samples": 300,
+    "elites": 30,
+    "iterations": 30,
+    "execution": "25 controls/replan, native success stop"
+  },
+  {
+    "model": "W5 JEPA",
+    "input": "RGB + proprio, image decoder retained",
+    "history": "native wrapper ctxt_window=2",
+    "frameskip": 5,
+    "horizon": 6,
+    "control_steps": 75,
+    "planner": "native CEM, image decoding each iteration",
+    "samples": 300,
+    "elites": 10,
+    "iterations": 30,
+    "execution": "6 model actions/replan, no success stop"
+  },
+  {
+    "model": "W6 DINO/LeWM P1",
+    "input": "native backend observations",
+    "history": 3,
+    "frameskip": 5,
+    "horizon": "1,3,5,10,20",
+    "control_steps": "5,15,25,50,100 forecast after context",
+    "planner": "fixed offline reference controls",
+    "samples": null,
+    "elites": null,
+    "iterations": null,
+    "execution": "cached encoder / teacher / free comparison"
+  }
+]

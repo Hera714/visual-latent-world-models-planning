@@ -1,0 +1,4 @@
+model,split,episodes,frames,joint_position_error_px,block_position_error_px,block_angle_error_deg,gate_pass,scope,evidence
+spatial_conv,train,48,432,13.03875364982175,4.0384957478030135,1.280122744053516,N/A,"Selected on validation, internal test already viewed; not valid physical dynamics decoder",evidence/stage_d/evidence/stage_c/results/physical/PHYSICAL_RESULTS.json
+spatial_conv,validation,8,72,126.3002702638305,37.81667205566446,42.96014819803018,False,"Selected on validation, internal test already viewed; not valid physical dynamics decoder",evidence/stage_d/evidence/stage_c/results/physical/PHYSICAL_RESULTS.json
+spatial_conv,internal_test,8,72,136.79889768074347,57.46395228552951,77.74014048458201,False,"Selected on validation, internal test already viewed; not valid physical dynamics decoder",evidence/stage_d/evidence/stage_c/results/physical/PHYSICAL_RESULTS.json

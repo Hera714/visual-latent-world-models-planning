@@ -1,0 +1,13 @@
+{
+  "project": "Visual Latent World Models for Generalizable Planning",
+  "research_status": "completed",
+  "training_updates": {"dino_w4": 10000, "lewm_w4": 10000, "dino_cov100": 10000},
+  "dino_effective_batch": {"micro_batch": 8, "accumulation": 4, "effective": 32},
+  "success": {"joint_first_four_position_l2_px_lt": 20, "absolute_circular_angle_rad_lt": 0.3490658503988659},
+  "fixed_bank": {"pools": 80, "candidates_per_pool": 32, "proxy_source_groups": 40, "historical_simulator_mean_checks": true, "privileged_oracles": true},
+  "stage_c": {"cem_candidates": 300, "elites": 30, "iterations": 30, "control_horizon": 25, "model_horizon": 5, "frameskip": 5, "independent_tasks_per_method": 16},
+  "release_preparation": {"new_training": false, "new_learned_model_inference": false, "new_simulator_calls": 0},
+  "unified_three_model_evaluation": null,
+  "formal_multi_type_ood": null,
+  "validated_planning_improvement": false
+}

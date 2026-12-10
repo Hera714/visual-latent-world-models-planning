@@ -1,0 +1,7 @@
+alternative,baseline,metric,estimate,ci95_low,ci95_high,proxy_source_groups,scope
+real_latent_oracle,model,top1_success,0.2375,0.1375,0.325,40,Privileged diagnostic alternatives are not executable improvements
+real_latent_oracle,model,physical_regret,-0.5382089195780202,-0.6645354859660128,-0.4156599737070154,40,Privileged diagnostic alternatives are not executable improvements
+physical_oracle,model,top1_success,0.3625,0.2625,0.4625,40,Privileged diagnostic alternatives are not executable improvements
+physical_oracle,model,physical_regret,-0.721564090987515,-0.833733655112661,-0.6194231082191322,40,Privileged diagnostic alternatives are not executable improvements
+random_expected,model,top1_success,-0.1046875,-0.191015625,-0.03124023437500014,40,Privileged diagnostic alternatives are not executable improvements
+random_expected,model,physical_regret,0.4381879998780317,0.2707069163325421,0.614825340084318,40,Privileged diagnostic alternatives are not executable improvements

@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "split": "validation",
+  "selection_seed": 20261201,
+  "source_split": "pusht_noise/val",
+  "source_lengths_sha256": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+  "episode_ids_reserved": [
+    11,
+    17,
+    0,
+    15,
+    2,
+    3,
+    14
+  ],
+  "num_unique_episodes": 7,
+  "cases": [
+    {
+      "case_id": "validation_000",
+      "episode_id": 14,
+      "start_offset": 81,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262201,
+      "planner_seed": 20272201
+    },
+    {
+      "case_id": "validation_001",
+      "episode_id": 2,
+      "start_offset": 18,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262202,
+      "planner_seed": 20272202
+    },
+    {
+      "case_id": "validation_002",
+      "episode_id": 0,
+      "start_offset": 40,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262203,
+      "planner_seed": 20272203
+    },
+    {
+      "case_id": "validation_003",
+      "episode_id": 15,
+      "start_offset": 92,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262204,
+      "planner_seed": 20272204
+    },
+    {
+      "case_id": "validation_004",
+      "episode_id": 3,
+      "start_offset": 34,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262205,
+      "planner_seed": 20272205
+    },
+    {
+      "case_id": "validation_005",
+      "episode_id": 17,
+      "start_offset": 36,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262206,
+      "planner_seed": 20272206
+    },
+    {
+      "case_id": "validation_006",
+      "episode_id": 0,
+      "start_offset": 17,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262207,
+      "planner_seed": 20272207
+    },
+    {
+      "case_id": "validation_007",
+      "episode_id": 3,
+      "start_offset": 50,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262208,
+      "planner_seed": 20272208
+    },
+    {
+      "case_id": "validation_008",
+      "episode_id": 2,
+      "start_offset": 54,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262209,
+      "planner_seed": 20272209
+    },
+    {
+      "case_id": "validation_009",
+      "episode_id": 14,
+      "start_offset": 92,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262210,
+      "planner_seed": 20272210
+    },
+    {
+      "case_id": "validation_010",
+      "episode_id": 2,
+      "start_offset": 0,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262211,
+      "planner_seed": 20272211
+    },
+    {
+      "case_id": "validation_011",
+      "episode_id": 14,
+      "start_offset": 137,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262212,
+      "planner_seed": 20272212
+    },
+    {
+      "case_id": "validation_012",
+      "episode_id": 14,
+      "start_offset": 117,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262213,
+      "planner_seed": 20272213
+    },
+    {
+      "case_id": "validation_013",
+      "episode_id": 2,
+      "start_offset": 76,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262214,
+      "planner_seed": 20272214
+    },
+    {
+      "case_id": "validation_014",
+      "episode_id": 0,
+      "start_offset": 42,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262215,
+      "planner_seed": 20272215
+    },
+    {
+      "case_id": "validation_015",
+      "episode_id": 0,
+      "start_offset": 73,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262216,
+      "planner_seed": 20272216
+    },
+    {
+      "case_id": "validation_016",
+      "episode_id": 3,
+      "start_offset": 57,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262217,
+      "planner_seed": 20272217
+    },
+    {
+      "case_id": "validation_017",
+      "episode_id": 0,
+      "start_offset": 34,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262218,
+      "planner_seed": 20272218
+    },
+    {
+      "case_id": "validation_018",
+      "episode_id": 15,
+      "start_offset": 55,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262219,
+      "planner_seed": 20272219
+    },
+    {
+      "case_id": "validation_019",
+      "episode_id": 14,
+      "start_offset": 113,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262220,
+      "planner_seed": 20272220
+    },
+    {
+      "case_id": "validation_020",
+      "episode_id": 2,
+      "start_offset": 82,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262221,
+      "planner_seed": 20272221
+    },
+    {
+      "case_id": "validation_021",
+      "episode_id": 2,
+      "start_offset": 92,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262222,
+      "planner_seed": 20272222
+    },
+    {
+      "case_id": "validation_022",
+      "episode_id": 15,
+      "start_offset": 17,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262223,
+      "planner_seed": 20272223
+    },
+    {
+      "case_id": "validation_023",
+      "episode_id": 14,
+      "start_offset": 1,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262224,
+      "planner_seed": 20272224
+    },
+    {
+      "case_id": "validation_024",
+      "episode_id": 14,
+      "start_offset": 40,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262225,
+      "planner_seed": 20272225
+    },
+    {
+      "case_id": "validation_025",
+      "episode_id": 17,
+      "start_offset": 43,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262226,
+      "planner_seed": 20272226
+    },
+    {
+      "case_id": "validation_026",
+      "episode_id": 3,
+      "start_offset": 84,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262227,
+      "planner_seed": 20272227
+    },
+    {
+      "case_id": "validation_027",
+      "episode_id": 15,
+      "start_offset": 70,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262228,
+      "planner_seed": 20272228
+    },
+    {
+      "case_id": "validation_028",
+      "episode_id": 3,
+      "start_offset": 9,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262229,
+      "planner_seed": 20272229
+    },
+    {
+      "case_id": "validation_029",
+      "episode_id": 11,
+      "start_offset": 46,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262230,
+      "planner_seed": 20272230
+    },
+    {
+      "case_id": "validation_030",
+      "episode_id": 15,
+      "start_offset": 10,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262231,
+      "planner_seed": 20272231
+    },
+    {
+      "case_id": "validation_031",
+      "episode_id": 15,
+      "start_offset": 100,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262232,
+      "planner_seed": 20272232
+    },
+    {
+      "case_id": "validation_032",
+      "episode_id": 17,
+      "start_offset": 31,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262233,
+      "planner_seed": 20272233
+    },
+    {
+      "case_id": "validation_033",
+      "episode_id": 14,
+      "start_offset": 80,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262234,
+      "planner_seed": 20272234
+    },
+    {
+      "case_id": "validation_034",
+      "episode_id": 11,
+      "start_offset": 80,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262235,
+      "planner_seed": 20272235
+    },
+    {
+      "case_id": "validation_035",
+      "episode_id": 3,
+      "start_offset": 74,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262236,
+      "planner_seed": 20272236
+    },
+    {
+      "case_id": "validation_036",
+      "episode_id": 14,
+      "start_offset": 21,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262237,
+      "planner_seed": 20272237
+    },
+    {
+      "case_id": "validation_037",
+      "episode_id": 2,
+      "start_offset": 1,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262238,
+      "planner_seed": 20272238
+    },
+    {
+      "case_id": "validation_038",
+      "episode_id": 3,
+      "start_offset": 77,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262239,
+      "planner_seed": 20272239
+    },
+    {
+      "case_id": "validation_039",
+      "episode_id": 0,
+      "start_offset": 57,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262240,
+      "planner_seed": 20272240
+    },
+    {
+      "case_id": "validation_040",
+      "episode_id": 2,
+      "start_offset": 10,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262241,
+      "planner_seed": 20272241
+    },
+    {
+      "case_id": "validation_041",
+      "episode_id": 17,
+      "start_offset": 18,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262242,
+      "planner_seed": 20272242
+    },
+    {
+      "case_id": "validation_042",
+      "episode_id": 2,
+      "start_offset": 5,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262243,
+      "planner_seed": 20272243
+    },
+    {
+      "case_id": "validation_043",
+      "episode_id": 3,
+      "start_offset": 15,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262244,
+      "planner_seed": 20272244
+    },
+    {
+      "case_id": "validation_044",
+      "episode_id": 14,
+      "start_offset": 31,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262245,
+      "planner_seed": 20272245
+    },
+    {
+      "case_id": "validation_045",
+      "episode_id": 17,
+      "start_offset": 30,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262246,
+      "planner_seed": 20272246
+    },
+    {
+      "case_id": "validation_046",
+      "episode_id": 2,
+      "start_offset": 123,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262247,
+      "planner_seed": 20272247
+    },
+    {
+      "case_id": "validation_047",
+      "episode_id": 15,
+      "start_offset": 29,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262248,
+      "planner_seed": 20272248
+    },
+    {
+      "case_id": "validation_048",
+      "episode_id": 15,
+      "start_offset": 40,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262249,
+      "planner_seed": 20272249
+    },
+    {
+      "case_id": "validation_049",
+      "episode_id": 3,
+      "start_offset": 70,
+      "goal_offset_steps": 25,
+      "environment_seed": 20262250,
+      "planner_seed": 20272250
+    }
+  ],
+  "limitations": "Cases from the same episode are dependent; only seven source episodes reserved for this split. Goal is reconstructed by replay of the recorded 25-step action sequence. Simulator/version must be pinned and reconstruction verified."
+}

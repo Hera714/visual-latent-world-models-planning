@@ -1,0 +1,62 @@
+[
+  {
+    "alternative": "real_latent_oracle",
+    "baseline": "model",
+    "metric": "top1_success",
+    "estimate": 0.2375,
+    "ci95_low": 0.1375,
+    "ci95_high": 0.325,
+    "proxy_source_groups": 40,
+    "scope": "Privileged diagnostic alternatives are not executable improvements"
+  },
+  {
+    "alternative": "real_latent_oracle",
+    "baseline": "model",
+    "metric": "physical_regret",
+    "estimate": -0.5382089195780202,
+    "ci95_low": -0.6645354859660128,
+    "ci95_high": -0.4156599737070154,
+    "proxy_source_groups": 40,
+    "scope": "Privileged diagnostic alternatives are not executable improvements"
+  },
+  {
+    "alternative": "physical_oracle",
+    "baseline": "model",
+    "metric": "top1_success",
+    "estimate": 0.3625,
+    "ci95_low": 0.2625,
+    "ci95_high": 0.4625,
+    "proxy_source_groups": 40,
+    "scope": "Privileged diagnostic alternatives are not executable improvements"
+  },
+  {
+    "alternative": "physical_oracle",
+    "baseline": "model",
+    "metric": "physical_regret",
+    "estimate": -0.721564090987515,
+    "ci95_low": -0.833733655112661,
+    "ci95_high": -0.6194231082191322,
+    "proxy_source_groups": 40,
+    "scope": "Privileged diagnostic alternatives are not executable improvements"
+  },
+  {
+    "alternative": "random_expected",
+    "baseline": "model",
+    "metric": "top1_success",
+    "estimate": -0.1046875,
+    "ci95_low": -0.191015625,
+    "ci95_high": -0.03124023437500014,
+    "proxy_source_groups": 40,
+    "scope": "Privileged diagnostic alternatives are not executable improvements"
+  },
+  {
+    "alternative": "random_expected",
+    "baseline": "model",
+    "metric": "physical_regret",
+    "estimate": 0.4381879998780317,
+    "ci95_low": 0.2707069163325421,
+    "ci95_high": 0.614825340084318,
+    "proxy_source_groups": 40,
+    "scope": "Privileged diagnostic alternatives are not executable improvements"
+  }
+]

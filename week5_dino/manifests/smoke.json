@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "split": "smoke",
+  "selection_seed": 20261201,
+  "source_split": "pusht_noise/val",
+  "source_lengths_sha256": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+  "episode_ids_reserved": [
+    12,
+    13,
+    16,
+    8,
+    9,
+    10,
+    18
+  ],
+  "num_unique_episodes": 7,
+  "cases": [
+    {
+      "case_id": "smoke_000",
+      "episode_id": 18,
+      "start_offset": 85,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261201,
+      "planner_seed": 20271201
+    },
+    {
+      "case_id": "smoke_001",
+      "episode_id": 18,
+      "start_offset": 39,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261202,
+      "planner_seed": 20271202
+    },
+    {
+      "case_id": "smoke_002",
+      "episode_id": 16,
+      "start_offset": 23,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261203,
+      "planner_seed": 20271203
+    },
+    {
+      "case_id": "smoke_003",
+      "episode_id": 9,
+      "start_offset": 29,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261204,
+      "planner_seed": 20271204
+    },
+    {
+      "case_id": "smoke_004",
+      "episode_id": 10,
+      "start_offset": 2,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261205,
+      "planner_seed": 20271205
+    },
+    {
+      "case_id": "smoke_005",
+      "episode_id": 18,
+      "start_offset": 100,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261206,
+      "planner_seed": 20271206
+    },
+    {
+      "case_id": "smoke_006",
+      "episode_id": 18,
+      "start_offset": 66,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261207,
+      "planner_seed": 20271207
+    },
+    {
+      "case_id": "smoke_007",
+      "episode_id": 18,
+      "start_offset": 73,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261208,
+      "planner_seed": 20271208
+    },
+    {
+      "case_id": "smoke_008",
+      "episode_id": 12,
+      "start_offset": 108,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261209,
+      "planner_seed": 20271209
+    },
+    {
+      "case_id": "smoke_009",
+      "episode_id": 10,
+      "start_offset": 47,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261210,
+      "planner_seed": 20271210
+    },
+    {
+      "case_id": "smoke_010",
+      "episode_id": 8,
+      "start_offset": 65,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261211,
+      "planner_seed": 20271211
+    },
+    {
+      "case_id": "smoke_011",
+      "episode_id": 18,
+      "start_offset": 36,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261212,
+      "planner_seed": 20271212
+    },
+    {
+      "case_id": "smoke_012",
+      "episode_id": 9,
+      "start_offset": 75,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261213,
+      "planner_seed": 20271213
+    },
+    {
+      "case_id": "smoke_013",
+      "episode_id": 12,
+      "start_offset": 28,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261214,
+      "planner_seed": 20271214
+    },
+    {
+      "case_id": "smoke_014",
+      "episode_id": 16,
+      "start_offset": 37,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261215,
+      "planner_seed": 20271215
+    },
+    {
+      "case_id": "smoke_015",
+      "episode_id": 8,
+      "start_offset": 11,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261216,
+      "planner_seed": 20271216
+    },
+    {
+      "case_id": "smoke_016",
+      "episode_id": 13,
+      "start_offset": 44,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261217,
+      "planner_seed": 20271217
+    },
+    {
+      "case_id": "smoke_017",
+      "episode_id": 9,
+      "start_offset": 59,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261218,
+      "planner_seed": 20271218
+    },
+    {
+      "case_id": "smoke_018",
+      "episode_id": 12,
+      "start_offset": 35,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261219,
+      "planner_seed": 20271219
+    },
+    {
+      "case_id": "smoke_019",
+      "episode_id": 9,
+      "start_offset": 34,
+      "goal_offset_steps": 25,
+      "environment_seed": 20261220,
+      "planner_seed": 20271220
+    }
+  ],
+  "limitations": "Cases from the same episode are dependent; only seven source episodes reserved for this split. Goal is reconstructed by replay of the recorded 25-step action sequence. Simulator/version must be pinned and reconstruction verified."
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "dataset": "all",
+    "metric": "rms_spearman_physical_cost",
+    "valid_pools": 80,
+    "valid_source_groups": 40,
+    "estimate": 0.0765625,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  },
+  {
+    "dataset": "all",
+    "metric": "rms_failure_auroc",
+    "valid_pools": 42,
+    "valid_source_groups": 33,
+    "estimate": 0.5206843131229234,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  },
+  {
+    "dataset": "W8_primary",
+    "metric": "rms_spearman_physical_cost",
+    "valid_pools": 20,
+    "valid_source_groups": 10,
+    "estimate": 0.2302969208211144,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  },
+  {
+    "dataset": "W8_primary",
+    "metric": "rms_failure_auroc",
+    "valid_pools": 10,
+    "valid_source_groups": 8,
+    "estimate": 0.5869852249854336,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "metric": "rms_spearman_physical_cost",
+    "valid_pools": 30,
+    "valid_source_groups": 15,
+    "estimate": 0.1075268817204301,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "metric": "rms_failure_auroc",
+    "valid_pools": 18,
+    "valid_source_groups": 13,
+    "estimate": 0.5639980728337449,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "metric": "rms_spearman_physical_cost",
+    "valid_pools": 30,
+    "valid_source_groups": 15,
+    "estimate": -0.05689149560117302,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "metric": "rms_failure_auroc",
+    "valid_pools": 14,
+    "valid_source_groups": 12,
+    "estimate": 0.4295604655278598,
+    "interpretation": "Retrospective, not threshold validation; undefined AUROC for single-class banks"
+  }
+]

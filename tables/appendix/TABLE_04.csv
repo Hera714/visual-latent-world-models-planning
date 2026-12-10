@@ -1,0 +1,7 @@
+category,metric,count,denominator,evidence,finalization_note
+04_failure_decomposition,no_success_banks,38,80,P0_SUMMARY.json,No-success bank = candidate coverage failure; successful bank/model failure = scoring miss.
+04_failure_decomposition,successful_banks,42,80,P0_SUMMARY.json,No-success bank = candidate coverage failure; successful bank/model failure = scoring miss.
+04_failure_decomposition,model_top1_success,13.0,80,P0_SUMMARY.json,No-success bank = candidate coverage failure; successful bank/model failure = scoring miss.
+04_failure_decomposition,scoring_missed_successful_banks,29.0,80,P0_SUMMARY.json,No-success bank = candidate coverage failure; successful bank/model failure = scoring miss.
+04_failure_decomposition,real_latent_top1_success,32.0,80,P0_SUMMARY.json,No-success bank = candidate coverage failure; successful bank/model failure = scoring miss.
+04_failure_decomposition,model_top5_success_coverage,20.0,80,P0_SUMMARY.json,No-success bank = candidate coverage failure; successful bank/model failure = scoring miss.

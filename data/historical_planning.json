@@ -1,0 +1,101 @@
+[
+  {
+    "path": "archive://project/runs/week5_dino/formal_mpc3_v1/episodes.jsonl",
+    "model": "official",
+    "records": 100,
+    "valid": 100,
+    "successes": 87,
+    "source_episode_count": 7,
+    "protocols": "custom_bounded_mpc",
+    "final_state_success_count": 87,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_dino/formal_mpc3_v1/episodes.jsonl",
+    "model": "trained",
+    "records": 100,
+    "valid": 100,
+    "successes": 76,
+    "source_episode_count": 7,
+    "protocols": "custom_bounded_mpc",
+    "final_state_success_count": 76,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_dino/smoke_mpc3_v1/episodes.jsonl",
+    "model": "official",
+    "records": 20,
+    "valid": 20,
+    "successes": 15,
+    "source_episode_count": 7,
+    "protocols": "custom_bounded_mpc",
+    "final_state_success_count": 15,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_dino/smoke_mpc3_v1/episodes.jsonl",
+    "model": "trained",
+    "records": 20,
+    "valid": 20,
+    "successes": 14,
+    "source_episode_count": 7,
+    "protocols": "custom_bounded_mpc",
+    "final_state_success_count": 14,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_dino/validation_mpc3_v1/episodes.jsonl",
+    "model": "official",
+    "records": 50,
+    "valid": 50,
+    "successes": 45,
+    "source_episode_count": 7,
+    "protocols": "custom_bounded_mpc",
+    "final_state_success_count": 45,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_dino/validation_mpc3_v1/episodes.jsonl",
+    "model": "trained",
+    "records": 50,
+    "valid": 50,
+    "successes": 42,
+    "source_episode_count": 7,
+    "protocols": "custom_bounded_mpc",
+    "final_state_success_count": 42,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_lewm/common_smoke20_v1/episodes.jsonl",
+    "model": "lewm_official",
+    "records": 20,
+    "valid": 20,
+    "successes": 17,
+    "source_episode_count": 7,
+    "protocols": "lewm_common_task_goal25_budget75_native_planner",
+    "final_state_success_count": 17,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_lewm/common_smoke20_v1/episodes.jsonl",
+    "model": "lewm_trained",
+    "records": 20,
+    "valid": 20,
+    "successes": 1,
+    "source_episode_count": 7,
+    "protocols": "lewm_common_task_goal25_budget75_native_planner",
+    "final_state_success_count": 1,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  },
+  {
+    "path": "archive://project/runs/week5_jepa/smoke_reference_v1/episodes.jsonl",
+    "model": "jepa_official",
+    "records": 20,
+    "valid": 20,
+    "successes": 15,
+    "source_episode_count": 7,
+    "protocols": "jepa_taskaligned_goal25_budget75_nativeplanner",
+    "final_state_success_count": 15,
+    "scope": "Historical original/adapted-task reference only; different histories, early stop, decoder and replan semantics; not unified comparison"
+  }
+]

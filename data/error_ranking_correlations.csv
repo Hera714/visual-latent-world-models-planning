@@ -1,0 +1,13 @@
+dataset,source_groups,metric,spearman_with_mean_prediction_mse,scope
+all,40,model_spearman_physical,0.06998123827392122,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+all,40,model_top1_success,0.03501550519870773,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+all,40,model_physical_regret,0.11801125703564729,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W8_primary,10,model_spearman_physical,0.309090909090909,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W8_primary,10,model_top1_success,0.5756398451820646,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W8_primary,10,model_physical_regret,0.04242424242424241,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W9_exploratory_check,15,model_spearman_physical,-0.22142857142857136,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W9_exploratory_check,15,model_top1_success,-0.3657300963844246,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W9_exploratory_check,15,model_physical_regret,0.4357142857142856,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W9_exploratory_dev,15,model_spearman_physical,0.13928571428571426,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W9_exploratory_dev,15,model_top1_success,0.24425210522959862,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+W9_exploratory_dev,15,model_physical_regret,-0.06785714285714285,"Retrospective association, neither causal nor independent confirmation; no CI with small groups"

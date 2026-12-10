@@ -1,0 +1,32 @@
+[
+  {
+    "category": "02_unified_cross_model",
+    "model": "DINO-WM",
+    "success": null,
+    "n": null,
+    "status": "not performed",
+    "reason": "No three-model matched candidate/observation/action/history/execution protocol",
+    "evidence": "source_config_*.yaml and historical_planning.json",
+    "finalization_note": "Strict unified three-model comparison not executed; all missing cells N/A."
+  },
+  {
+    "category": "02_unified_cross_model",
+    "model": "LeWM",
+    "success": null,
+    "n": null,
+    "status": "not performed",
+    "reason": "No three-model matched candidate/observation/action/history/execution protocol",
+    "evidence": "source_config_*.yaml and historical_planning.json",
+    "finalization_note": "Strict unified three-model comparison not executed; all missing cells N/A."
+  },
+  {
+    "category": "02_unified_cross_model",
+    "model": "JEPA-WMs",
+    "success": null,
+    "n": null,
+    "status": "not performed",
+    "reason": "No three-model matched candidate/observation/action/history/execution protocol",
+    "evidence": "source_config_*.yaml and historical_planning.json",
+    "finalization_note": "Strict unified three-model comparison not executed; all missing cells N/A."
+  }
+]

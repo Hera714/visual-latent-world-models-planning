@@ -1,0 +1,155 @@
+[
+  {
+    "category": "07_generalization_scope",
+    "model": "DINO-WM",
+    "shift": "translated_layout",
+    "pools": 80,
+    "success": null,
+    "status": "historical translated-layout fixed-bank diagnosis",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed.",
+    "id_pools": 40,
+    "translated_layout_pools": 40,
+    "scope": "40 ID + 40 translated-layout fixed banks, not 80 OOD episodes"
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "DINO-WM",
+    "shift": "appearance",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "DINO-WM",
+    "shift": "action_distribution",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "DINO-WM",
+    "shift": "dynamics",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "DINO-WM",
+    "shift": "new_seed",
+    "pools": null,
+    "success": null,
+    "status": "Stage C held-out seed only; no new Stage D experiment",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "LeWM",
+    "shift": "translated_layout",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "LeWM",
+    "shift": "appearance",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "LeWM",
+    "shift": "action_distribution",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "LeWM",
+    "shift": "dynamics",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "LeWM",
+    "shift": "new_seed",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "JEPA-WMs",
+    "shift": "translated_layout",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "JEPA-WMs",
+    "shift": "appearance",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "JEPA-WMs",
+    "shift": "action_distribution",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "JEPA-WMs",
+    "shift": "dynamics",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  },
+  {
+    "category": "07_generalization_scope",
+    "model": "JEPA-WMs",
+    "shift": "new_seed",
+    "pools": null,
+    "success": null,
+    "status": "not performed",
+    "evidence": "AUDIT.json / Stage C freeze",
+    "finalization_note": "Historical translated-layout diagnostic only; formal OOD closed-loop/coverage training not completed."
+  }
+]

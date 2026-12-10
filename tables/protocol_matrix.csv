@@ -1,0 +1,7 @@
+model,input,history,frameskip,horizon,control_steps,planner,samples,elites,iterations,execution
+DINO P0 cov100,224 RGB + agent xy/vx/vy,1 initial observation,5,5,25,native CEM posterior 32/300 subsample,300,30,"1..30, real-simulator mean early stop",single open-loop replay per candidate
+Stage C cov100,224 RGB + agent proprio,1 initial observation,5,5,25,model-only CEM,300,30,30,25 controls once
+W5 DINO,224 RGB + agent proprio,native one-frame planning,5,5,<=75,native CEM + simulator mean early stop,300,30,<=30,"25 controls/replan, <=3 rounds"
+W5 LeWM,"224 RGB, native CLS",recorded planning history=1,5,5,<=75 with success stop,native CEM,300,30,30,"25 controls/replan, native success stop"
+W5 JEPA,"RGB + proprio, image decoder retained",native wrapper ctxt_window=2,5,6,75,"native CEM, image decoding each iteration",300,10,30,"6 model actions/replan, no success stop"
+W6 DINO/LeWM P1,native backend observations,3,5,"1,3,5,10,20","5,15,25,50,100 forecast after context",fixed offline reference controls,N/A,N/A,N/A,cached encoder / teacher / free comparison

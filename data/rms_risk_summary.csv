@@ -1,0 +1,9 @@
+dataset,metric,valid_pools,valid_source_groups,estimate,interpretation
+all,rms_spearman_physical_cost,80,40,0.0765625,"Retrospective, not threshold validation; undefined AUROC for single-class banks"
+all,rms_failure_auroc,42,33,0.5206843131229234,"Retrospective, not threshold validation; undefined AUROC for single-class banks"
+W8_primary,rms_spearman_physical_cost,20,10,0.2302969208211144,"Retrospective, not threshold validation; undefined AUROC for single-class banks"
+W8_primary,rms_failure_auroc,10,8,0.5869852249854336,"Retrospective, not threshold validation; undefined AUROC for single-class banks"
+W9_exploratory_check,rms_spearman_physical_cost,30,15,0.1075268817204301,"Retrospective, not threshold validation; undefined AUROC for single-class banks"
+W9_exploratory_check,rms_failure_auroc,18,13,0.5639980728337449,"Retrospective, not threshold validation; undefined AUROC for single-class banks"
+W9_exploratory_dev,rms_spearman_physical_cost,30,15,-0.05689149560117302,"Retrospective, not threshold validation; undefined AUROC for single-class banks"
+W9_exploratory_dev,rms_failure_auroc,14,12,0.4295604655278598,"Retrospective, not threshold validation; undefined AUROC for single-class banks"

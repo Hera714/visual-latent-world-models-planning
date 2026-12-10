@@ -1,0 +1,26 @@
+{
+  "coverage": "100",
+  "budget_updates": 10000,
+  "micro_batch": 8,
+  "accumulation": 4,
+  "effective_batch": 32,
+  "total_sample_presentations": 320000,
+  "train_windows": 1446320,
+  "dev_windows": 208767,
+  "equivalent_window_epochs": 0.2212511753968693,
+  "seed": 0,
+  "encoder_frozen": true,
+  "decoder": false,
+  "source_episodes": 13635,
+  "initial_model_sha256": {
+    "predictor": "5e0e7b21bc67b1cfdd2b8348fc0340a35c0847fd1a8a26a991776ea8b6b16065",
+    "proprio_encoder": "e276a441b0f614759e46adc9aaf1ee335337320422471c268a2ec4c56ad53615",
+    "action_encoder": "fc2538b174f3cd0118ce5b545a073bb61bb6753a22538d74040115f3fb82c1b2",
+    "encoder": "6b2c03b98eae87ce78fa207657769ed26c14c1d4be15006db8f46387e21c11bf"
+  },
+  "original_forward_loss_optimizers_unchanged": true,
+  "legacy_metadata_correction": "W4 micro_seen40000/step10000 implies accumulation4, effective batch32, not the unadjusted native cfg field8.",
+  "elapsed_seconds": 8103.050832673092,
+  "peak_allocated_bytes": 4274478592,
+  "peak_reserved_bytes": 4569694208
+}

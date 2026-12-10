@@ -1,0 +1,62 @@
+[
+  {
+    "condition": "id",
+    "score": "model",
+    "pools": 40,
+    "success_count": 11,
+    "rate": 0.275,
+    "ci95_low": 0.15,
+    "ci95_high": 0.425,
+    "scope": "Historical translated-layout candidate selection; not closed-loop OOD success"
+  },
+  {
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "pools": 40,
+    "success_count": 23,
+    "rate": 0.575,
+    "ci95_low": 0.425,
+    "ci95_high": 0.725,
+    "scope": "Historical translated-layout candidate selection; not closed-loop OOD success"
+  },
+  {
+    "condition": "id",
+    "score": "physical_oracle",
+    "pools": 40,
+    "success_count": 29,
+    "rate": 0.725,
+    "ci95_low": 0.575,
+    "ci95_high": 0.85,
+    "scope": "Historical translated-layout candidate selection; not closed-loop OOD success"
+  },
+  {
+    "condition": "ood",
+    "score": "model",
+    "pools": 40,
+    "success_count": 2,
+    "rate": 0.05,
+    "ci95_low": 0.0,
+    "ci95_high": 0.125,
+    "scope": "Historical translated-layout candidate selection; not closed-loop OOD success"
+  },
+  {
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "pools": 40,
+    "success_count": 9,
+    "rate": 0.225,
+    "ci95_low": 0.1,
+    "ci95_high": 0.35,
+    "scope": "Historical translated-layout candidate selection; not closed-loop OOD success"
+  },
+  {
+    "condition": "ood",
+    "score": "physical_oracle",
+    "pools": 40,
+    "success_count": 13,
+    "rate": 0.325,
+    "ci95_low": 0.2,
+    "ci95_high": 0.475,
+    "scope": "Historical translated-layout candidate selection; not closed-loop OOD success"
+  }
+]

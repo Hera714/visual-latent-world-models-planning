@@ -1,0 +1,6402 @@
+[
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_001",
+    "source_group": "val_001",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_003",
+    "source_group": "val_003",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_005",
+    "source_group": "val_005",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_006",
+    "source_group": "val_006",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_008",
+    "source_group": "val_008",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_010",
+    "source_group": "val_010",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_011",
+    "source_group": "val_011",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_016",
+    "source_group": "val_016",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_017",
+    "source_group": "val_017",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W8_primary",
+    "case_id": "val_019",
+    "source_group": "val_019",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_014_0",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_008_0",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_024_0",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_028_0",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.75
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_009_0",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.75
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_022_0",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_012_0",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.625
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_025_0",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_006_0",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_000_0",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.625
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_011_0",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_023_0",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_016_0",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_003_0",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.625
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "case_id": "formal_029_0",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.75
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_005_0",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_017_0",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_019_0",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 1.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.625
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_013_0",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_010_0",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_027_0",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_001_0",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_002_0",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_018_0",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_026_0",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_007_0",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_015_0",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.75
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_004_0",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.375
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.5
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_020_0",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.25
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "model",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 1,
+    "candidates": 8,
+    "success_fraction": 0.125
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 2,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 3,
+    "candidates": 8,
+    "success_fraction": 0.0
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "case_id": "formal_021_0",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "score": "real_latent_oracle",
+    "rank_quartile": 4,
+    "candidates": 8,
+    "success_fraction": 0.0
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "dataset": "all",
+    "source_groups": 40,
+    "metric": "model_spearman_physical",
+    "spearman_with_mean_prediction_mse": 0.06998123827392122,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "all",
+    "source_groups": 40,
+    "metric": "model_top1_success",
+    "spearman_with_mean_prediction_mse": 0.03501550519870773,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "all",
+    "source_groups": 40,
+    "metric": "model_physical_regret",
+    "spearman_with_mean_prediction_mse": 0.11801125703564729,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_groups": 10,
+    "metric": "model_spearman_physical",
+    "spearman_with_mean_prediction_mse": 0.309090909090909,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_groups": 10,
+    "metric": "model_top1_success",
+    "spearman_with_mean_prediction_mse": 0.5756398451820646,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_groups": 10,
+    "metric": "model_physical_regret",
+    "spearman_with_mean_prediction_mse": 0.04242424242424241,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_groups": 15,
+    "metric": "model_spearman_physical",
+    "spearman_with_mean_prediction_mse": -0.22142857142857136,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_groups": 15,
+    "metric": "model_top1_success",
+    "spearman_with_mean_prediction_mse": -0.3657300963844246,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_groups": 15,
+    "metric": "model_physical_regret",
+    "spearman_with_mean_prediction_mse": 0.4357142857142856,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_groups": 15,
+    "metric": "model_spearman_physical",
+    "spearman_with_mean_prediction_mse": 0.13928571428571426,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_groups": 15,
+    "metric": "model_top1_success",
+    "spearman_with_mean_prediction_mse": 0.24425210522959862,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_groups": 15,
+    "metric": "model_physical_regret",
+    "spearman_with_mean_prediction_mse": -0.06785714285714285,
+    "scope": "Retrospective association, neither causal nor independent confirmation; no CI with small groups"
+  }
+]

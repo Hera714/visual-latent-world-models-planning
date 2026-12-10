@@ -1,0 +1,33 @@
+{
+  "raw_sha256": "d7ff3dbd879770f83c2ea8b9b2f71ba496805162d8ca607b34e88c74e872293b",
+  "pools": 80,
+  "candidates": 2560,
+  "proxy_source_groups": 40,
+  "success_labels_recomputed": true,
+  "candidate_costs_and_selected_indices_match": true,
+  "top1_success_counts": {
+    "model": 13,
+    "real_latent_oracle": 32,
+    "physical_oracle": 42
+  },
+  "model_top5_success_coverage": 20,
+  "successful_banks": 42,
+  "banks_without_success": 38,
+  "model_misses_in_successful_banks": 29,
+  "rms_source_equal": {
+    "rms_spearman_physical_cost": {
+      "estimate": 0.0765625,
+      "valid_source_groups": 40,
+      "valid_pools": 80
+    },
+    "rms_failure_auroc": {
+      "estimate": 0.5206843131229234,
+      "valid_source_groups": 33,
+      "valid_pools": 42
+    }
+  },
+  "confidence_intervals": "Archived stratified source-bootstrap intervals retained; not independently resampled by this script.",
+  "scope": "Historical simulator-assisted posterior banks; privileged Oracles; dependent samples; no new inference.",
+  "new_model_calls": 0,
+  "new_simulator_calls": 0
+}

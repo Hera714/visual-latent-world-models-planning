@@ -1,0 +1,50 @@
+[
+  {
+    "category": "04_failure_decomposition",
+    "metric": "no_success_banks",
+    "count": 38,
+    "denominator": 80,
+    "evidence": "P0_SUMMARY.json",
+    "finalization_note": "No-success bank = candidate coverage failure; successful bank/model failure = scoring miss."
+  },
+  {
+    "category": "04_failure_decomposition",
+    "metric": "successful_banks",
+    "count": 42,
+    "denominator": 80,
+    "evidence": "P0_SUMMARY.json",
+    "finalization_note": "No-success bank = candidate coverage failure; successful bank/model failure = scoring miss."
+  },
+  {
+    "category": "04_failure_decomposition",
+    "metric": "model_top1_success",
+    "count": 13.0,
+    "denominator": 80,
+    "evidence": "P0_SUMMARY.json",
+    "finalization_note": "No-success bank = candidate coverage failure; successful bank/model failure = scoring miss."
+  },
+  {
+    "category": "04_failure_decomposition",
+    "metric": "scoring_missed_successful_banks",
+    "count": 29.0,
+    "denominator": 80,
+    "evidence": "P0_SUMMARY.json",
+    "finalization_note": "No-success bank = candidate coverage failure; successful bank/model failure = scoring miss."
+  },
+  {
+    "category": "04_failure_decomposition",
+    "metric": "real_latent_top1_success",
+    "count": 32.0,
+    "denominator": 80,
+    "evidence": "P0_SUMMARY.json",
+    "finalization_note": "No-success bank = candidate coverage failure; successful bank/model failure = scoring miss."
+  },
+  {
+    "category": "04_failure_decomposition",
+    "metric": "model_top5_success_coverage",
+    "count": 20.0,
+    "denominator": 80,
+    "evidence": "P0_SUMMARY.json",
+    "finalization_note": "No-success bank = candidate coverage failure; successful bank/model failure = scoring miss."
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "scope": "CPU synthetic component checks; no learned world model, checkpoint, CUDA or simulator",
+  "search": {"tests": 14, "passed": 14},
+  "objectives": {"tests": 17, "passed": 17},
+  "total_tests": 31,
+  "passed": true,
+  "new_learned_model_calls": 0,
+  "new_simulator_calls": 0,
+  "scientific_performance_validation": false
+}

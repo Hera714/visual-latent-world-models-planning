@@ -1,0 +1,38 @@
+[
+  {
+    "category": "08_targeted_improvement",
+    "method": "Stage D new intervention",
+    "n": null,
+    "success": null,
+    "status": "not performed; diagnostic and independent-evaluation gates not yet satisfied",
+    "evidence": "Stage_D_Research_Plan.md",
+    "finalization_note": "No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions."
+  },
+  {
+    "category": "08_targeted_improvement",
+    "method": "Stage C original",
+    "n": 16,
+    "success": 0,
+    "status": "independent seed-held-out, historical now",
+    "evidence": "stage_c_record_checks.json",
+    "finalization_note": "No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions."
+  },
+  {
+    "category": "08_targeted_improvement",
+    "method": "Stage C smooth 0.01",
+    "n": 16,
+    "success": 0,
+    "status": "independent seed-held-out, historical now",
+    "evidence": "stage_c_record_checks.json",
+    "finalization_note": "No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions."
+  },
+  {
+    "category": "08_targeted_improvement",
+    "method": "Stage C progress",
+    "n": 16,
+    "success": 0,
+    "status": "independent seed-held-out, historical now",
+    "evidence": "stage_c_record_checks.json",
+    "finalization_note": "No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions."
+  }
+]

@@ -1,0 +1,5 @@
+category,method,n,success,status,evidence,finalization_note
+08_targeted_improvement,Stage D new intervention,N/A,N/A,not performed; diagnostic and independent-evaluation gates not yet satisfied,Stage_D_Research_Plan.md,No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions.
+08_targeted_improvement,Stage C original,16,0,"independent seed-held-out, historical now",stage_c_record_checks.json,No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions.
+08_targeted_improvement,Stage C smooth 0.01,16,0,"independent seed-held-out, historical now",stage_c_record_checks.json,No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions.
+08_targeted_improvement,Stage C progress,16,0,"independent seed-held-out, historical now",stage_c_record_checks.json,No independent success gain; Stage C held-out seeds already viewed. Fast Track closes new interventions.

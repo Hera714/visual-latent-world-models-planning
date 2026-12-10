@@ -1,0 +1,7 @@
+condition,score,pools,success_count,rate,ci95_low,ci95_high,scope
+id,model,40,11,0.275,0.15,0.425,Historical translated-layout candidate selection; not closed-loop OOD success
+id,real_latent_oracle,40,23,0.575,0.425,0.725,Historical translated-layout candidate selection; not closed-loop OOD success
+id,physical_oracle,40,29,0.725,0.575,0.85,Historical translated-layout candidate selection; not closed-loop OOD success
+ood,model,40,2,0.05,0.0,0.125,Historical translated-layout candidate selection; not closed-loop OOD success
+ood,real_latent_oracle,40,9,0.225,0.1,0.35,Historical translated-layout candidate selection; not closed-loop OOD success
+ood,physical_oracle,40,13,0.325,0.2,0.475,Historical translated-layout candidate selection; not closed-loop OOD success

@@ -1,0 +1,17 @@
+Licensing notice for this research release
+
+No blanket open-source license is granted over this mixed-source repository.
+Original project additions, documentation and generated analysis: all rights
+reserved by their respective authors unless separately stated. Availability
+for inspection does not itself grant redistribution rights.
+
+Upstream-derived material remains subject to its original license:
+- DINO-WM: MIT; see third_party/licenses/DINO-WM-MIT.txt.
+- LeWM: MIT; see third_party/licenses/LeWM-MIT.txt.
+- JEPA-WMs: CC BY-NC 4.0 and third-party terms; see the included notices.
+
+The two stage_c/original_*_source.py reference extracts are from DINO-WM and
+retain its MIT copyright and permission notice. External repositories,
+weights and datasets are not included. Their terms must be checked separately.
+
+See THIRD_PARTY_NOTICES.md and docs/upstream_sources.md for provenance.

@@ -1,0 +1,722 @@
+[
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_001",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.15212609970674487,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_001",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.22287390029325513,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_003",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.20894428152492667,
+    "rms_failure_auroc": 0.7096774193548387,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_003",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.21554252199413487,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_005",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.0656158357771261,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_005",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.3779325513196481,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_006",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.4758064516129032,
+    "rms_failure_auroc": 0.5166666666666667,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_006",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.6308651026392961,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_008",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.04105571847507331,
+    "rms_failure_auroc": 0.26666666666666666,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_008",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.5146627565982405,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_010",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.2635630498533724,
+    "rms_failure_auroc": 0.6160714285714286,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_010",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.33284457478005863,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_011",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.007697947214076245,
+    "rms_failure_auroc": 0.9354838709677419,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_011",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.13086510263929618,
+    "rms_failure_auroc": 0.47126436781609193,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_016",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.17045454545454544,
+    "rms_failure_auroc": 0.3548387096774194,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_016",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.02382697947214076,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_017",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.24780058651026388,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_017",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.0846774193548387,
+    "rms_failure_auroc": 0.8709677419354839,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_019",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.532624633431085,
+    "rms_failure_auroc": 0.7485714285714286,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W8_primary",
+    "source_group": "val_019",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.37683284457478006,
+    "rms_failure_auroc": 0.5666666666666667,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "52c665954b1bedb4",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.25439882697947214,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "52c665954b1bedb4",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.5076979472140762,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "794dff02d5fb648c",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.33321114369501464,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "794dff02d5fb648c",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.2287390029325513,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.03115835777126099,
+    "rms_failure_auroc": 0.25287356321839083,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "bf088b8ecdd5a1ba",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.09567448680351906,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "fc878d9976163210",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.028958944281524925,
+    "rms_failure_auroc": 0.5089285714285714,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "fc878d9976163210",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.18988269794721407,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.5282258064516129,
+    "rms_failure_auroc": 0.17307692307692307,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "e3d44980b73a3c0e",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.3603372434017595,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "32acade58142197d",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.21480938416422285,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "32acade58142197d",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.07991202346041056,
+    "rms_failure_auroc": 0.59375,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "8dce80092d879ebb",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.08614369501466275,
+    "rms_failure_auroc": 0.5666666666666667,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "8dce80092d879ebb",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.07881231671554251,
+    "rms_failure_auroc": 0.3870967741935484,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.5872434017595308,
+    "rms_failure_auroc": 0.19545454545454546,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "7826f34b0b0532f6",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.11656891495601172,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "2d46610947fe2993",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.3929618768328445,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "2d46610947fe2993",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.43804985337243396,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "c7d04834390a34a6",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.3801319648093841,
+    "rms_failure_auroc": 0.25,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "c7d04834390a34a6",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.05535190615835778,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "e65d83cccf0029df",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.03005865102639296,
+    "rms_failure_auroc": 0.37714285714285717,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "e65d83cccf0029df",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.5993401759530792,
+    "rms_failure_auroc": 0.9195402298850575,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "74b58d51e552ea87",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.18951612903225803,
+    "rms_failure_auroc": 0.7816091954022989,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "74b58d51e552ea87",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.2976539589442815,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.15175953079178883,
+    "rms_failure_auroc": 0.2857142857142857,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "3b3ad03f692f418d",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.4050586510263929,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.07111436950146627,
+    "rms_failure_auroc": 0.32142857142857145,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "90ff5620767bc9b1",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.3673020527859237,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.052419354838709666,
+    "rms_failure_auroc": 0.6666666666666666,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_dev",
+    "source_group": "9fa6372a53d038a5",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.2947214076246334,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.2313049853372434,
+    "rms_failure_auroc": 0.358974358974359,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "f3485cc65abc91dd",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.48350439882697943,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "dae7318edfe82e79",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.3027859237536657,
+    "rms_failure_auroc": 0.7419354838709677,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "dae7318edfe82e79",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.29838709677419356,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "2ec74825ccbba889",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.27089442815249265,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "2ec74825ccbba889",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.07148093841642228,
+    "rms_failure_auroc": 0.6666666666666666,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "5d9b23db7e176830",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.10373900293255131,
+    "rms_failure_auroc": 0.5357142857142857,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "5d9b23db7e176830",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.12133431085043987,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "acdffcb94d209579",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.30131964809384165,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "acdffcb94d209579",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.2071114369501466,
+    "rms_failure_auroc": 0.47126436781609193,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.2976539589442815,
+    "rms_failure_auroc": 0.4827586206896552,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "3c740f975a19f7c1",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.5351906158357771,
+    "rms_failure_auroc": 0.6451612903225806,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "c75974f39bfb0102",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.23936950146627564,
+    "rms_failure_auroc": 0.65,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "c75974f39bfb0102",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.5359237536656891,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "988135d011caed27",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.17925219941348972,
+    "rms_failure_auroc": 0.4,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "988135d011caed27",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.17485337243401758,
+    "rms_failure_auroc": 0.5481481481481482,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.15212609970674487,
+    "rms_failure_auroc": 0.5806451612903226,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "bdb7394ad4b35fd2",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.2214076246334311,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.3698680351906158,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "9ae36fb3c93ff62e",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.07258064516129031,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.4461143695014662,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "9b43bc701b34c3e1",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.010263929618768328,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "ccdc402e896ec252",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": -0.014662756598240468,
+    "rms_failure_auroc": 0.2903225806451613,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "ccdc402e896ec252",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.22360703812316712,
+    "rms_failure_auroc": 0.6436781609195402,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "4ab17630099a9acd",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.31231671554252194,
+    "rms_failure_auroc": 0.25806451612903225,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "4ab17630099a9acd",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.04655425219941349,
+    "rms_failure_auroc": 0.6474358974358975,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "97c8e9390822fca1",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.013929618768328446,
+    "rms_failure_auroc": 0.5267857142857143,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "97c8e9390822fca1",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.1000733137829912,
+    "rms_failure_auroc": null,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "id",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.43841642228739,
+    "rms_failure_auroc": 0.7166666666666667,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  },
+  {
+    "dataset": "W9_exploratory_check",
+    "source_group": "323a2bd1ab7303b0",
+    "condition": "ood",
+    "candidates": 32,
+    "rms_spearman_physical_cost": 0.5612170087976538,
+    "rms_failure_auroc": 0.967741935483871,
+    "scope": "Exploratory within-bank marginal RMS; no fitted/calibrated deployment detector"
+  }
+]

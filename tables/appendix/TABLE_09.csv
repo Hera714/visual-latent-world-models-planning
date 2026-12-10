@@ -1,0 +1,4 @@
+category,experiment,new_predictor_calls,new_simulator_calls,new_training_updates,equal_compute_success,status,evidence,finalization_note,predictor_batches,candidate_steps
+09_compute_budget,Stage D CPU reuse,0,0,0,N/A,no new GPU/planning,P0_SUMMARY.json / EXISTING_EVIDENCE_SUMMARY.json,CPU consolidation only; new predictor/encoder/training/simulator calls = 0.,N/A,N/A
+09_compute_budget,Stage C standard CEM,N/A,N/A,N/A,N/A,fixed forward sampling budget,stage_c/METHOD_IMPROVEMENT_REPORT.md,CPU consolidation only; new predictor/encoder/training/simulator calls = 0.,150,45000
+09_compute_budget,Three-model equal wallclock or FLOPs,N/A,N/A,N/A,N/A,not performed,No such matched experiment,CPU consolidation only; new predictor/encoder/training/simulator calls = 0.,N/A,N/A

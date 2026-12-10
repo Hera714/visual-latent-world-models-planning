@@ -1,0 +1,4 @@
+category,model,success,n,status,reason,evidence,finalization_note
+02_unified_cross_model,DINO-WM,N/A,N/A,not performed,No three-model matched candidate/observation/action/history/execution protocol,source_config_*.yaml and historical_planning.json,Strict unified three-model comparison not executed; all missing cells N/A.
+02_unified_cross_model,LeWM,N/A,N/A,not performed,No three-model matched candidate/observation/action/history/execution protocol,source_config_*.yaml and historical_planning.json,Strict unified three-model comparison not executed; all missing cells N/A.
+02_unified_cross_model,JEPA-WMs,N/A,N/A,not performed,No three-model matched candidate/observation/action/history/execution protocol,source_config_*.yaml and historical_planning.json,Strict unified three-model comparison not executed; all missing cells N/A.

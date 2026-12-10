@@ -1,0 +1,31 @@
+[
+  {
+    "category": "09_compute_budget",
+    "experiment": "Stage D CPU reuse",
+    "new_predictor_calls": 0,
+    "new_simulator_calls": 0,
+    "new_training_updates": 0,
+    "equal_compute_success": null,
+    "status": "no new GPU/planning",
+    "evidence": "P0_SUMMARY.json / EXISTING_EVIDENCE_SUMMARY.json",
+    "finalization_note": "CPU consolidation only; new predictor/encoder/training/simulator calls = 0."
+  },
+  {
+    "category": "09_compute_budget",
+    "experiment": "Stage C standard CEM",
+    "predictor_batches": 150,
+    "candidate_steps": 45000,
+    "equal_compute_success": null,
+    "status": "fixed forward sampling budget",
+    "evidence": "stage_c/METHOD_IMPROVEMENT_REPORT.md",
+    "finalization_note": "CPU consolidation only; new predictor/encoder/training/simulator calls = 0."
+  },
+  {
+    "category": "09_compute_budget",
+    "experiment": "Three-model equal wallclock or FLOPs",
+    "equal_compute_success": null,
+    "status": "not performed",
+    "evidence": "No such matched experiment",
+    "finalization_note": "CPU consolidation only; new predictor/encoder/training/simulator calls = 0."
+  }
+]

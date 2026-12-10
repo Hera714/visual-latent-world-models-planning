@@ -1,0 +1,1041 @@
+{
+  "schema_version": 1,
+  "role": "probe_train",
+  "cases": [
+    {
+      "case_id": "probe_train_01313",
+      "split": "train",
+      "episode": 1313,
+      "group": "337.563,296.484,3.54",
+      "frames": [
+        0,
+        22,
+        45,
+        67,
+        90,
+        112,
+        135,
+        158
+      ]
+    },
+    {
+      "case_id": "probe_train_04343",
+      "split": "train",
+      "episode": 4343,
+      "group": "196.011,120.368,0.247",
+      "frames": [
+        0,
+        14,
+        28,
+        42,
+        56,
+        70,
+        84,
+        98
+      ]
+    },
+    {
+      "case_id": "probe_train_02828",
+      "split": "train",
+      "episode": 2828,
+      "group": "94.318,416.993,4.176",
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        81,
+        101,
+        121,
+        142
+      ]
+    },
+    {
+      "case_id": "probe_train_01919",
+      "split": "train",
+      "episode": 1919,
+      "group": "317.607,356.886,5.813",
+      "frames": [
+        0,
+        17,
+        35,
+        53,
+        70,
+        88,
+        106,
+        124
+      ]
+    },
+    {
+      "case_id": "probe_train_11918",
+      "split": "train",
+      "episode": 11918,
+      "group": "189.609,116.076,0.843",
+      "frames": [
+        0,
+        18,
+        37,
+        55,
+        74,
+        92,
+        111,
+        130
+      ]
+    },
+    {
+      "case_id": "probe_train_05353",
+      "split": "train",
+      "episode": 5353,
+      "group": "87.024,472.314,4.032",
+      "frames": [
+        0,
+        19,
+        39,
+        58,
+        78,
+        97,
+        117,
+        137
+      ]
+    },
+    {
+      "case_id": "probe_train_14847",
+      "split": "train",
+      "episode": 14847,
+      "group": "253.866,430.533,1.494",
+      "frames": [
+        0,
+        9,
+        19,
+        29,
+        38,
+        48,
+        58,
+        68
+      ]
+    },
+    {
+      "case_id": "probe_train_01212",
+      "split": "train",
+      "episode": 1212,
+      "group": "184.269,242.69,3.024",
+      "frames": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        116
+      ]
+    },
+    {
+      "case_id": "probe_train_04646",
+      "split": "train",
+      "episode": 4646,
+      "group": "282.499,336.975,3.108",
+      "frames": [
+        0,
+        22,
+        45,
+        68,
+        90,
+        113,
+        136,
+        159
+      ]
+    },
+    {
+      "case_id": "probe_train_04949",
+      "split": "train",
+      "episode": 4949,
+      "group": "124.076,463.581,4.187",
+      "frames": [
+        0,
+        23,
+        47,
+        70,
+        94,
+        117,
+        141,
+        165
+      ]
+    },
+    {
+      "case_id": "probe_train_12322",
+      "split": "train",
+      "episode": 12322,
+      "group": "174.025,327.724,3.252",
+      "frames": [
+        0,
+        20,
+        41,
+        61,
+        82,
+        102,
+        123,
+        144
+      ]
+    },
+    {
+      "case_id": "probe_train_07272",
+      "split": "train",
+      "episode": 7272,
+      "group": "300.004,414.58,4.7",
+      "frames": [
+        0,
+        18,
+        37,
+        56,
+        75,
+        94,
+        113,
+        132
+      ]
+    },
+    {
+      "case_id": "probe_train_10100",
+      "split": "train",
+      "episode": 10100,
+      "group": "156.607,465.909,2.615",
+      "frames": [
+        0,
+        26,
+        52,
+        79,
+        105,
+        132,
+        158,
+        185
+      ]
+    },
+    {
+      "case_id": "probe_train_07777",
+      "split": "train",
+      "episode": 7777,
+      "group": "294.134,336.197,1.212",
+      "frames": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        45,
+        54,
+        63
+      ]
+    },
+    {
+      "case_id": "probe_train_09797",
+      "split": "train",
+      "episode": 9797,
+      "group": "309.235,230.684,2.206",
+      "frames": [
+        0,
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126
+      ]
+    },
+    {
+      "case_id": "probe_train_09090",
+      "split": "train",
+      "episode": 9090,
+      "group": "173.116,369.151,1.211",
+      "frames": [
+        0,
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        111
+      ]
+    },
+    {
+      "case_id": "probe_train_16059",
+      "split": "train",
+      "episode": 16059,
+      "group": "226.395,420.208,3.496",
+      "frames": [
+        0,
+        28,
+        56,
+        84,
+        112,
+        140,
+        168,
+        196
+      ]
+    },
+    {
+      "case_id": "probe_train_05959",
+      "split": "train",
+      "episode": 5959,
+      "group": "363.197,438.743,3.249",
+      "frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        106
+      ]
+    },
+    {
+      "case_id": "probe_train_14342",
+      "split": "train",
+      "episode": 14342,
+      "group": "172.752,171.476,1.335",
+      "frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105
+      ]
+    },
+    {
+      "case_id": "probe_train_16463",
+      "split": "train",
+      "episode": 16463,
+      "group": "244.443,408.998,3.132",
+      "frames": [
+        0,
+        13,
+        27,
+        41,
+        54,
+        68,
+        82,
+        96
+      ]
+    },
+    {
+      "case_id": "probe_train_05050",
+      "split": "train",
+      "episode": 5050,
+      "group": "72.19,254.132,5.026",
+      "frames": [
+        0,
+        26,
+        53,
+        80,
+        106,
+        133,
+        160,
+        187
+      ]
+    },
+    {
+      "case_id": "probe_train_10201",
+      "split": "train",
+      "episode": 10201,
+      "group": "346.897,433.952,1.503",
+      "frames": [
+        0,
+        22,
+        44,
+        66,
+        88,
+        110,
+        132,
+        154
+      ]
+    },
+    {
+      "case_id": "probe_train_12120",
+      "split": "train",
+      "episode": 12120,
+      "group": "135.269,379.082,5.674",
+      "frames": [
+        0,
+        18,
+        37,
+        55,
+        74,
+        92,
+        111,
+        130
+      ]
+    },
+    {
+      "case_id": "probe_train_16665",
+      "split": "train",
+      "episode": 16665,
+      "group": "139.14,186.813,2.209",
+      "frames": [
+        0,
+        21,
+        42,
+        63,
+        84,
+        105,
+        126,
+        147
+      ]
+    },
+    {
+      "case_id": "probe_train_03636",
+      "split": "train",
+      "episode": 3636,
+      "group": "194.846,378.586,3.682",
+      "frames": [
+        0,
+        20,
+        41,
+        62,
+        82,
+        103,
+        124,
+        145
+      ]
+    },
+    {
+      "case_id": "probe_train_13736",
+      "split": "train",
+      "episode": 13736,
+      "group": "277.954,327.666,0.459",
+      "frames": [
+        0,
+        9,
+        18,
+        27,
+        36,
+        45,
+        54,
+        64
+      ]
+    },
+    {
+      "case_id": "probe_train_11716",
+      "split": "train",
+      "episode": 11716,
+      "group": "195.512,174.107,5.299",
+      "frames": [
+        0,
+        17,
+        35,
+        53,
+        70,
+        88,
+        106,
+        124
+      ]
+    },
+    {
+      "case_id": "probe_train_15453",
+      "split": "train",
+      "episode": 15453,
+      "group": "314.436,119.515,0.398",
+      "frames": [
+        0,
+        10,
+        20,
+        30,
+        41,
+        51,
+        61,
+        72
+      ]
+    },
+    {
+      "case_id": "probe_train_03030",
+      "split": "train",
+      "episode": 3030,
+      "group": "279.992,374.375,0.965",
+      "frames": [
+        0,
+        18,
+        37,
+        56,
+        75,
+        94,
+        113,
+        132
+      ]
+    },
+    {
+      "case_id": "probe_train_06161",
+      "split": "train",
+      "episode": 6161,
+      "group": "178.359,211.548,3.0",
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        140
+      ]
+    },
+    {
+      "case_id": "probe_train_09898",
+      "split": "train",
+      "episode": 9898,
+      "group": "334.347,323.704,5.156",
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        140
+      ]
+    },
+    {
+      "case_id": "probe_train_06262",
+      "split": "train",
+      "episode": 6262,
+      "group": "144.131,211.959,0.296",
+      "frames": [
+        0,
+        13,
+        26,
+        39,
+        53,
+        66,
+        79,
+        93
+      ]
+    },
+    {
+      "case_id": "probe_train_18483",
+      "split": "train",
+      "episode": 18483,
+      "group": "279.803,336.684,6.009",
+      "frames": [
+        0,
+        14,
+        29,
+        44,
+        59,
+        74,
+        89,
+        104
+      ]
+    },
+    {
+      "case_id": "probe_train_06565",
+      "split": "train",
+      "episode": 6565,
+      "group": "180.248,203.844,5.996",
+      "frames": [
+        0,
+        14,
+        29,
+        44,
+        59,
+        74,
+        89,
+        104
+      ]
+    },
+    {
+      "case_id": "probe_train_10504",
+      "split": "train",
+      "episode": 10504,
+      "group": "196.081,165.288,0.113",
+      "frames": [
+        0,
+        9,
+        19,
+        28,
+        38,
+        47,
+        57,
+        67
+      ]
+    },
+    {
+      "case_id": "probe_train_03535",
+      "split": "train",
+      "episode": 3535,
+      "group": "296.902,408.437,3.3",
+      "frames": [
+        0,
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126
+      ]
+    },
+    {
+      "case_id": "probe_train_12524",
+      "split": "train",
+      "episode": 12524,
+      "group": "328.506,153.192,5.048",
+      "frames": [
+        0,
+        29,
+        58,
+        87,
+        116,
+        145,
+        174,
+        204
+      ]
+    },
+    {
+      "case_id": "probe_train_02525",
+      "split": "train",
+      "episode": 2525,
+      "group": "196.243,157.178,5.753",
+      "frames": [
+        0,
+        9,
+        18,
+        28,
+        37,
+        47,
+        56,
+        66
+      ]
+    },
+    {
+      "case_id": "probe_train_04242",
+      "split": "train",
+      "episode": 4242,
+      "group": "240.979,303.664,4.921",
+      "frames": [
+        0,
+        11,
+        23,
+        34,
+        46,
+        57,
+        69,
+        81
+      ]
+    },
+    {
+      "case_id": "probe_train_14039",
+      "split": "train",
+      "episode": 14039,
+      "group": "378.204,423.581,2.749",
+      "frames": [
+        0,
+        13,
+        26,
+        40,
+        53,
+        67,
+        80,
+        94
+      ]
+    },
+    {
+      "case_id": "probe_train_16968",
+      "split": "train",
+      "episode": 16968,
+      "group": "315.684,284.737,0.554",
+      "frames": [
+        0,
+        9,
+        18,
+        28,
+        37,
+        47,
+        56,
+        66
+      ]
+    },
+    {
+      "case_id": "probe_train_03737",
+      "split": "train",
+      "episode": 3737,
+      "group": "107.999,317.264,4.413",
+      "frames": [
+        0,
+        19,
+        38,
+        58,
+        77,
+        97,
+        116,
+        136
+      ]
+    },
+    {
+      "case_id": "probe_train_13837",
+      "split": "train",
+      "episode": 13837,
+      "group": "172.192,366.912,3.204",
+      "frames": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112
+      ]
+    },
+    {
+      "case_id": "probe_train_15251",
+      "split": "train",
+      "episode": 15251,
+      "group": "314.677,327.184,5.119",
+      "frames": [
+        0,
+        13,
+        27,
+        41,
+        54,
+        68,
+        82,
+        96
+      ]
+    },
+    {
+      "case_id": "probe_train_03131",
+      "split": "train",
+      "episode": 3131,
+      "group": "220.203,376.01,5.148",
+      "frames": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        141
+      ]
+    },
+    {
+      "case_id": "probe_train_03232",
+      "split": "train",
+      "episode": 3232,
+      "group": "237.629,351.322,6.164",
+      "frames": [
+        0,
+        16,
+        32,
+        48,
+        65,
+        81,
+        97,
+        114
+      ]
+    },
+    {
+      "case_id": "probe_train_16261",
+      "split": "train",
+      "episode": 16261,
+      "group": "401.475,360.532,0.399",
+      "frames": [
+        0,
+        14,
+        29,
+        43,
+        58,
+        72,
+        87,
+        102
+      ]
+    },
+    {
+      "case_id": "probe_train_07373",
+      "split": "train",
+      "episode": 7373,
+      "group": "321.514,216.319,4.168",
+      "frames": [
+        0,
+        16,
+        32,
+        48,
+        65,
+        81,
+        97,
+        114
+      ]
+    },
+    {
+      "case_id": "probe_train_11413",
+      "split": "train",
+      "episode": 11413,
+      "group": "298.404,245.453,2.199",
+      "frames": [
+        0,
+        21,
+        42,
+        63,
+        84,
+        105,
+        126,
+        148
+      ]
+    },
+    {
+      "case_id": "probe_train_17170",
+      "split": "train",
+      "episode": 17170,
+      "group": "195.553,280.887,3.516",
+      "frames": [
+        0,
+        17,
+        35,
+        53,
+        71,
+        89,
+        107,
+        125
+      ]
+    },
+    {
+      "case_id": "probe_train_07070",
+      "split": "train",
+      "episode": 7070,
+      "group": "173.318,400.66,4.831",
+      "frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        106
+      ]
+    },
+    {
+      "case_id": "probe_train_06060",
+      "split": "train",
+      "episode": 6060,
+      "group": "127.255,215.962,2.772",
+      "frames": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        169
+      ]
+    },
+    {
+      "case_id": "probe_train_05252",
+      "split": "train",
+      "episode": 5252,
+      "group": "114.083,139.213,5.669",
+      "frames": [
+        0,
+        15,
+        31,
+        46,
+        62,
+        77,
+        93,
+        109
+      ]
+    },
+    {
+      "case_id": "probe_train_15756",
+      "split": "train",
+      "episode": 15756,
+      "group": "236.393,187.466,0.256",
+      "frames": [
+        0,
+        11,
+        22,
+        33,
+        44,
+        55,
+        66,
+        77
+      ]
+    },
+    {
+      "case_id": "probe_train_17372",
+      "split": "train",
+      "episode": 17372,
+      "group": "162.002,154.422,4.703",
+      "frames": [
+        0,
+        14,
+        28,
+        43,
+        57,
+        72,
+        86,
+        101
+      ]
+    },
+    {
+      "case_id": "probe_train_17271",
+      "split": "train",
+      "episode": 17271,
+      "group": "356.091,424.443,5.018",
+      "frames": [
+        0,
+        29,
+        58,
+        87,
+        116,
+        145,
+        174,
+        203
+      ]
+    },
+    {
+      "case_id": "probe_train_12221",
+      "split": "train",
+      "episode": 12221,
+      "group": "290.895,187.416,6.147",
+      "frames": [
+        0,
+        22,
+        45,
+        67,
+        90,
+        112,
+        135,
+        158
+      ]
+    },
+    {
+      "case_id": "probe_train_05151",
+      "split": "train",
+      "episode": 5151,
+      "group": "299.905,142.044,5.004",
+      "frames": [
+        0,
+        21,
+        43,
+        64,
+        86,
+        107,
+        129,
+        151
+      ]
+    },
+    {
+      "case_id": "probe_train_11312",
+      "split": "train",
+      "episode": 11312,
+      "group": "149.852,285.515,2.557",
+      "frames": [
+        0,
+        26,
+        52,
+        79,
+        105,
+        132,
+        158,
+        185
+      ]
+    },
+    {
+      "case_id": "probe_train_17574",
+      "split": "train",
+      "episode": 17574,
+      "group": "123.835,133.522,0.152",
+      "frames": [
+        0,
+        20,
+        41,
+        62,
+        82,
+        103,
+        124,
+        145
+      ]
+    },
+    {
+      "case_id": "probe_train_05858",
+      "split": "train",
+      "episode": 5858,
+      "group": "216.306,382.335,1.919",
+      "frames": [
+        0,
+        21,
+        42,
+        63,
+        84,
+        105,
+        126,
+        147
+      ]
+    },
+    {
+      "case_id": "probe_train_01818",
+      "split": "train",
+      "episode": 1818,
+      "group": "318.516,233.911,5.681",
+      "frames": [
+        0,
+        11,
+        23,
+        35,
+        46,
+        58,
+        70,
+        82
+      ]
+    },
+    {
+      "case_id": "probe_train_01515",
+      "split": "train",
+      "episode": 1515,
+      "group": "318.137,480.103,3.781",
+      "frames": [
+        0,
+        19,
+        38,
+        58,
+        77,
+        97,
+        116,
+        136
+      ]
+    },
+    {
+      "case_id": "probe_train_04545",
+      "split": "train",
+      "episode": 4545,
+      "group": "319.544,278.054,0.525",
+      "frames": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ]
+    }
+  ],
+  "grouping": "initial_object_pose_rounded_0.001_proxy_not_proven_original_source_id",
+  "history": 3,
+  "frameskip": 5,
+  "horizons": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "selection_seed": 20261203,
+  "limitation": "Existing W5 validation sources already viewed; official pretraining overlap unknown. LeWM clip-level trained on original training source."
+}

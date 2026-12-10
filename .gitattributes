@@ -1,0 +1,5 @@
+# Preserve evidence bytes and SHA256 values across platforms.
+* -text
+*.sh -text
+*.npz binary
+*.png binary

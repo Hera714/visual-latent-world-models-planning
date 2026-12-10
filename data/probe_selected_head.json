@@ -1,0 +1,38 @@
+[
+  {
+    "model": "spatial_conv",
+    "split": "train",
+    "episodes": 48,
+    "frames": 432,
+    "joint_position_error_px": 13.03875364982175,
+    "block_position_error_px": 4.0384957478030135,
+    "block_angle_error_deg": 1.280122744053516,
+    "gate_pass": null,
+    "scope": "Selected on validation, internal test already viewed; not valid physical dynamics decoder",
+    "evidence": "evidence/stage_d/evidence/stage_c/results/physical/PHYSICAL_RESULTS.json"
+  },
+  {
+    "model": "spatial_conv",
+    "split": "validation",
+    "episodes": 8,
+    "frames": 72,
+    "joint_position_error_px": 126.3002702638305,
+    "block_position_error_px": 37.81667205566446,
+    "block_angle_error_deg": 42.96014819803018,
+    "gate_pass": false,
+    "scope": "Selected on validation, internal test already viewed; not valid physical dynamics decoder",
+    "evidence": "evidence/stage_d/evidence/stage_c/results/physical/PHYSICAL_RESULTS.json"
+  },
+  {
+    "model": "spatial_conv",
+    "split": "internal_test",
+    "episodes": 8,
+    "frames": 72,
+    "joint_position_error_px": 136.79889768074347,
+    "block_position_error_px": 57.46395228552951,
+    "block_angle_error_deg": 77.74014048458201,
+    "gate_pass": false,
+    "scope": "Selected on validation, internal test already viewed; not valid physical dynamics decoder",
+    "evidence": "evidence/stage_d/evidence/stage_c/results/physical/PHYSICAL_RESULTS.json"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "csv_sha256": {
+    "data/prediction_aggregate.csv": "9e4f5c9ce1c7ff0fade9d51c724cd77e6166ede72767fd1b9b2f504c8228d308",
+    "data/w7_translated_layout.csv": "fda76335191d424020f87ea33f8ed47573e99dc22504e03e6ca23e794299514c",
+    "data/ranking_aggregate.csv": "152e329a57e9ade3961652f6d25b6e1f58b9823f804bfb5fbfd22c940c727a39",
+    "data/candidate_ranking.csv": "aacafa5eeaebe2cf28f73a8ac18704c77be1ae774744e6cbd5bb6b4447df5b18",
+    "data/cost_quantile_success.csv": "a9023fa166a0a5c5ccca84103b5124abc0aa5ee6297491e7a31168c201f58165",
+    "tables/TABLE_4_method_ablation.csv": "a55acaae4f280d2d55b5f6b57a62ccd1fd2b43782657e1b006c57e3eb36608a2",
+    "data/probe_selected_head.csv": "442c3ba19224ebca8232a76e469c9e2344ff419a38cde94723f7f9636c50ae7b"
+  },
+  "figures": 7,
+  "new_model_calls": 0,
+  "new_simulator_calls": 0
+}
