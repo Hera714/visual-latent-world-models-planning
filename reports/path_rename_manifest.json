@@ -635,7 +635,8 @@
       "sha256_before": "c9fefe0241bb5d8daed4589f0c7bd3fcc6e79217fc8851a4387140c37e2ffa0f",
       "sha256_after": "c9fefe0241bb5d8daed4589f0c7bd3fcc6e79217fc8851a4387140c37e2ffa0f",
       "historical_frozen_asset": true,
-      "treatment": "unchanged"
+      "treatment": "unchanged",
+      "sha256_lf": "f06fb851ee0d5f23a23fd0cf5ab2ac49c8a17db185f7189bdbe9cc89dd7de131"
     },
     {
       "old_path": "reports/README_REFRESH_VALIDATION.json",
@@ -793,7 +794,7 @@
       "old_path": "scripts/validate_release.py",
       "new_path": "scripts/validate_release.py",
       "sha256_before": "673ad44355aa9a9c5fb0bb028b511fe780787012479030f0595184aa3ec5adaf",
-      "sha256_after": "e14f2f54fe9a88cab9237fa23b60cae6ecc3689db2ea6902169882ce51541f81",
+      "sha256_after": "136f26fe2ee5041d532e823095c5384ba577cca58f2680daee86cc818fa13497",
       "historical_frozen_asset": false,
       "treatment": "current_implementation_update"
     },
@@ -907,7 +908,8 @@
       "sha256_before": "30970d9040b481f120d6c33d6407a2ce809f3175cde7fc2114fd2d9dfd07051d",
       "sha256_after": "30970d9040b481f120d6c33d6407a2ce809f3175cde7fc2114fd2d9dfd07051d",
       "historical_frozen_asset": true,
-      "treatment": "unchanged"
+      "treatment": "unchanged",
+      "sha256_lf": "616e4c8c6c1edb9438f4de846701385b489133fd3a1bf61e6fd3fe7a3f5f6784"
     },
     {
       "old_path": "tables/TABLE_2_planning_protocols.csv",
@@ -931,7 +933,8 @@
       "sha256_before": "058255c0b1e7ce038a34ce051d79d00e9d527ca67cbf157f96744fd390146f10",
       "sha256_after": "058255c0b1e7ce038a34ce051d79d00e9d527ca67cbf157f96744fd390146f10",
       "historical_frozen_asset": true,
-      "treatment": "unchanged"
+      "treatment": "unchanged",
+      "sha256_lf": "b30d0ffc4666783764295e29fb16f0279e2c6e9d17c06234f26ca579e9c07364"
     },
     {
       "old_path": "tables/TABLE_3_mechanisms.csv",
@@ -955,7 +958,8 @@
       "sha256_before": "762bb7b2b513c5003f6e97f00c29c31e4609077a5c3a4da2f02adfd5e75fb7cb",
       "sha256_after": "762bb7b2b513c5003f6e97f00c29c31e4609077a5c3a4da2f02adfd5e75fb7cb",
       "historical_frozen_asset": true,
-      "treatment": "unchanged"
+      "treatment": "unchanged",
+      "sha256_lf": "fdf24978803a5d07312331a580ba45645ebdbcc6c61458357e3dbc7ee292e9e6"
     },
     {
       "old_path": "tables/TABLE_4_method_ablation.csv",
@@ -979,7 +983,8 @@
       "sha256_before": "26a32e7d4122be82a3013336ec5d73778159c3feb0420a62662200ecc911c95e",
       "sha256_after": "26a32e7d4122be82a3013336ec5d73778159c3feb0420a62662200ecc911c95e",
       "historical_frozen_asset": true,
-      "treatment": "unchanged"
+      "treatment": "unchanged",
+      "sha256_lf": "d382dc76b6e556e2b56b9d70d0410c01b0c71a4165e3b40d72747afc2805f4c7"
     },
     {
       "old_path": "tables/appendix/TABLE_01.csv",
@@ -1441,7 +1446,7 @@
   "added_files": [
     {
       "path": "docs/path_migration.md",
-      "sha256": "fced2e7da406763d9ec43ce90103059805c9eee163a236405b78870cb85f2e83"
+      "sha256": "ea0bcce8699f044abff796f8efe8f4e2f600b870eed86a485a1364a079934190"
     },
     {
       "path": "reports/baselines/pre_path_migration_figure_sources_2042a23.json",

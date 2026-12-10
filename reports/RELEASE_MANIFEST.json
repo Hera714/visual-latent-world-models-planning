@@ -267,8 +267,8 @@
     },
     {
       "path": "docs/path_migration.md",
-      "bytes": 6317,
-      "sha256": "fced2e7da406763d9ec43ce90103059805c9eee163a236405b78870cb85f2e83"
+      "bytes": 6655,
+      "sha256": "ea0bcce8699f044abff796f8efe8f4e2f600b870eed86a485a1364a079934190"
     },
     {
       "path": "docs/reproduction.md",
@@ -617,8 +617,8 @@
     },
     {
       "path": "reports/path_rename_manifest.json",
-      "bytes": 69526,
-      "sha256": "475bdd9a47ae29e3b50d34cdaed3dad834e980364e85fa89fb9c29a0b6c16bf4"
+      "bytes": 69966,
+      "sha256": "36cf1e1420ee862bd5cb52f43a4e94c10e942b2e238ac80906f58153b1acf463"
     },
     {
       "path": "reports/README_REFRESH_VALIDATION.json",
@@ -648,7 +648,7 @@
     {
       "path": "reports/VALIDATION.json",
       "bytes": 4309,
-      "sha256": "a4c35c28d0a3a24838a94ffce43c6e148faf1e603b5ebc5c12d8eeb87e4c1c23"
+      "sha256": "1fc494f2cec476b98802ecc7c0956c0c422b9c0f62bcb1d2cde55ae28d1ff206"
     },
     {
       "path": "reproduction_prepare/dino_training.py",
@@ -702,8 +702,8 @@
     },
     {
       "path": "scripts/validate_release.py",
-      "bytes": 8704,
-      "sha256": "e14f2f54fe9a88cab9237fa23b60cae6ecc3689db2ea6902169882ce51541f81"
+      "bytes": 9439,
+      "sha256": "136f26fe2ee5041d532e823095c5384ba577cca58f2680daee86cc818fa13497"
     },
     {
       "path": "src/adapters/dino.py",

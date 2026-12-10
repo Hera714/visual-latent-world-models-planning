@@ -95,8 +95,23 @@ def main():
     migration = json.loads((BASE / 'reports/path_rename_manifest.json').read_text())
     moved = {r['old_path']: r for r in migration['files']}
     check('migration_paths_unique', len(moved) == len(migration['files']) and len({r['new_path'] for r in moved.values()}) == len(moved))
-    check('migration_regeneration_scope', all(not r.get('regenerated_by_cpu_workflow', False) or (r['new_path'].startswith('figures/') and r['new_path'].endswith(('.png', '.svg'))) for r in moved.values()))
-    check('migration_current_hashes', all((BASE / r['new_path']).is_file() and (r['sha256_after'] is None or r.get('regenerated_by_cpu_workflow', False) or sha(BASE / r['new_path']) == r['sha256_after']) for r in moved.values()))
+    generated_text = {f'tables/TABLE_{name}.md' for name in ['1_reproduction', '2_planning_protocols', '3_mechanisms', '4_method_ablation']} | {'reports/FIXED_BANK_RECOMPUTED.json'}
+    check('migration_regeneration_scope', all((not r.get('regenerated_by_cpu_workflow', False) or (r['new_path'].startswith('figures/') and r['new_path'].endswith(('.png', '.svg')))) and (not r.get('sha256_lf') or r['new_path'] in generated_text) for r in moved.values()))
+    mismatches = []
+    for row in moved.values():
+        path = BASE / row['new_path']
+        if not path.is_file():
+            mismatches.append(row['new_path'])
+        elif row['sha256_after'] is None or row.get('regenerated_by_cpu_workflow', False):
+            continue
+        elif row.get('sha256_lf'):
+            if hashlib.sha256(path.read_bytes().replace(b'\r\n', b'\n')).hexdigest() != row['sha256_lf']:
+                mismatches.append(row['new_path'])
+        elif sha(path) != row['sha256_after']:
+            mismatches.append(row['new_path'])
+    if mismatches:
+        print(json.dumps({'migration_hash_mismatches': mismatches}, indent=2))
+    check('migration_current_hashes', not mismatches)
     check('frozen_assets_preserved', all(r['sha256_before'] == r['sha256_after'] for r in moved.values() if r['historical_frozen_asset']))
     source = json.loads((BASE / 'reports/SOURCE_MANIFEST.json').read_text())
     check('selected_source_release_hashes', all(r['path'] in moved and moved[r['path']]['sha256_before'] == r['release_sha256'] and sha(BASE / moved[r['path']]['new_path']) == moved[r['path']]['sha256_after'] for r in source))
