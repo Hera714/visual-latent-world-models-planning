@@ -15,7 +15,7 @@ The first script exports 31 CSV views and four Markdown main tables from frozen 
 
 This path requires no checkpoints, dataset download, CUDA, renderer or simulator. It rebuilds analysis views and selected raw-data diagnostics. It does not recreate every historical experiment. Archived 10,000-resample source-bootstrap confidence intervals are retained, not falsely described as independently recomputed. The compact raw bank does not contain all rendered observations or every CEM candidate.
 
-`reports/VALIDATION.json` and `reports/FIXED_BANK_RECOMPUTED.json` record actual completed checks. Source hashes are in `reports/SOURCE_MANIFEST.json`; output inventory is in `reports/RELEASE_MANIFEST.json`. Archive identifiers refer to excluded historical evidence and need not resolve locally.
+`reports/VALIDATION.json` and `reports/FIXED_BANK_RECOMPUTED.json` record actual completed checks. Source hashes are in `reports/SOURCE_MANIFEST.json`; output inventory is in `reports/RELEASE_MANIFEST.json`. The first release's manifest and validation receipt are preserved byte-for-byte in `reports/baselines/initial_release_manifest_915885e.json` and `reports/baselines/initial_validation_915885e.json`; they describe commit `915885ed0ed188930a3b9a15e3642064e749c7a7`, not the current documentation. `reports/README_REFRESH_VALIDATION.json` records the documentation refresh's CPU rerun and invariant checks. Archive identifiers refer to excluded historical evidence and need not resolve locally.
 
 ## Optional synthetic component checks
 

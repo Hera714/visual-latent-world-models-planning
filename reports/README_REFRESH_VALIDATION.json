@@ -1,0 +1,49 @@
+{
+  "baseline_commit": "915885ed0ed188930a3b9a15e3642064e749c7a7",
+  "scope": "Bilingual documentation and GitHub presentation refresh; no new research experiment",
+  "python": "3.13.12",
+  "cpu_dependencies": {
+    "installation_command_exit_code": 0,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "executed_commands": [
+    {"command": "python -m pip install -r requirements.txt", "exit_code": 0},
+    {"command": "python scripts/rebuild_tables.py", "exit_code": 0, "csv_views": 31, "markdown_main_tables": 4},
+    {"command": "python scripts/analyze_fixed_banks.py", "exit_code": 0, "model_top1": 13, "real_latent_oracle_top1": 32, "physical_oracle_top1": 42, "banks_without_success": 38, "model_misses_in_successful_banks": 29},
+    {"command": "python scripts/plot_figures.py", "exit_code": 0, "png_families": 7, "svg_families": 7},
+    {"command": "python -B -m unittest discover -s stage_c -p tests_search.py -v", "exit_code": 0, "passed_tests": 14},
+    {"command": "python -B -m unittest discover -s stage_c -p tests_objectives.py -v", "exit_code": 0, "passed_tests": 17}
+  ],
+  "release_validator_receipt": "reports/VALIDATION.json",
+  "release_validator_note": "Generated after this receipt by python scripts/validate_release.py; success is recorded in that receipt, not assumed here.",
+  "invariants_before_release_validator": {
+    "baseline_existing_files": 169,
+    "unchanged_existing_files": 167,
+    "changed_existing_files": ["README.md", "docs/reproduction.md"],
+    "all_original_scientific_data_code_configs_and_licenses_byte_identical": true,
+    "csv_markdown_tables_and_recomputed_bank_report_byte_identical": true,
+    "regenerated_pngs_byte_identical": true,
+    "regenerated_svgs_equal_after_normalizing_date_and_element_ids": true,
+    "original_svg_bytes_retained_after_content_verification": true,
+    "bilingual_core_numeric_claims_checked": true,
+    "no_google_search_documentation_links": true
+  },
+  "preserved_initial_release_receipts": {
+    "manifest": "reports/baselines/initial_release_manifest_915885e.json",
+    "validation": "reports/baselines/initial_validation_915885e.json",
+    "byte_identical_to_baseline_commit": true
+  },
+  "raw_bank_sha256": "d7ff3dbd879770f83c2ea8b9b2f71ba496805162d8ca607b34e88c74e872293b",
+  "new_learned_model_calls": 0,
+  "new_simulator_calls": 0,
+  "gpu_workflows_executed": false,
+  "scientific_boundaries": [
+    "Historical simulator-assisted posterior banks with dependent candidates and proxy source groups",
+    "Privileged Oracles are offline diagnostics, not deployable planners or a causal decomposition",
+    "Historical model protocols differ; no fair three-model leaderboard",
+    "Archived bootstrap confidence intervals retained, not independently resampled",
+    "No validated planning-success improvement and no blanket repository-wide MIT license"
+  ]
+}

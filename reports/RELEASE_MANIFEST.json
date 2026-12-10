@@ -252,8 +252,8 @@
     },
     {
       "path": "docs/reproduction.md",
-      "bytes": 6745,
-      "sha256": "08dd5ac2b10ad518e60d386a1aeacb35bb1cde8b35d736623db3955fa0a6948c"
+      "bytes": 7148,
+      "sha256": "6e73e671df40a2a43e6cbd0ecf5bc4a7f29a0707c87fc7a4a7ec4d88baebce3a"
     },
     {
       "path": "docs/results_and_limitations.md",
@@ -342,8 +342,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 6880,
-      "sha256": "fa803174b6c74c271a5daa4b0036f7baa854fb44f0ce69c4c69568b271a062a0"
+      "bytes": 11078,
+      "sha256": "5059aa8d83581544c472d3da585e041368837130b8f423b4b29c896f7a913732"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 9900,
+      "sha256": "ae3159e899cb1a6282e8127810ec2e16effb51207772f86d0b6dbb6dd4d23fb3"
+    },
+    {
+      "path": "reports/baselines/initial_release_manifest_915885e.json",
+      "bytes": 28366,
+      "sha256": "7a2eaa3d9454a17e7562786ec9a482d6de72e2092dfb011ea9201db461b5337b"
+    },
+    {
+      "path": "reports/baselines/initial_validation_915885e.json",
+      "bytes": 4120,
+      "sha256": "0be231e392c951913665bed7ca21de47e5bd36b07476a8dae177c9fad40800ef"
     },
     {
       "path": "reports/FIGURE_SOURCES.json",
@@ -354,6 +369,11 @@
       "path": "reports/FIXED_BANK_RECOMPUTED.json",
       "bytes": 1104,
       "sha256": "c9fefe0241bb5d8daed4589f0c7bd3fcc6e79217fc8851a4387140c37e2ffa0f"
+    },
+    {
+      "path": "reports/README_REFRESH_VALIDATION.json",
+      "bytes": 2879,
+      "sha256": "3aa0abd68e72c4543adf7633ca19abe7a450da8f17cb4b1ef9204d6e11fdb54b"
     },
     {
       "path": "reports/SCIENTIFIC_VALUE_COMPARISON.json",
@@ -378,7 +398,7 @@
     {
       "path": "reports/VALIDATION.json",
       "bytes": 4120,
-      "sha256": "0be231e392c951913665bed7ca21de47e5bd36b07476a8dae177c9fad40800ef"
+      "sha256": "f0d52e05df8608482b678bd0eed57a7b14b947d78b0ae849abb8b582438d4d33"
     },
     {
       "path": "reproduction_prepare/dino_training.py",
