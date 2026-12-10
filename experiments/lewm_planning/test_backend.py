@@ -6,7 +6,7 @@ import tempfile
 import types
 import unittest
 import numpy as np
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 from src.adapters.lewm import ModelAdapter,PlannerAdapter
 from src.eval.lewm_runner import EpisodeRunner
 from make_cases import select_cases

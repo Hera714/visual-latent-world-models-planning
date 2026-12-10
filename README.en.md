@@ -91,15 +91,15 @@ These results document separate adaptation workflows and **do not form a fair th
 
 ## Repository guide
 
-The historical directory names are retained to preserve working entry points, imports and evidence references.
+Current entry points are organized by model and function. See [path migration](docs/path_migration.md) for old-to-new paths, hashes and evidence boundaries. Historical W4/W6/Stage C protocol identities remain unchanged.
 
 | Path | Role |
 |---|---|
-| `week5_dino/` | Historical DINO adaptation and bounded-MPC evaluation wrappers |
-| `week5_lewm/` | LeWM adaptation, native CEM and common-task evaluation wrappers |
-| `week5_jepa/` | Official JEPA checkpoint reference instrumentation |
-| `week6_rollout/` | Frozen-window preparation, native extraction and multi-step/Probe diagnostics |
-| `stage_c/` | Modular search/objectives, frozen exploratory grid and synthetic component tests |
+| `experiments/dino_wm_planning/` | Historical DINO adaptation and bounded-MPC evaluation wrappers |
+| `experiments/lewm_planning/` | LeWM adaptation, native CEM and common-task evaluation wrappers |
+| `experiments/jepa_wms_reference/` | Official JEPA checkpoint reference instrumentation |
+| `experiments/latent_rollout/` | Frozen-window preparation, native extraction and multi-step/Probe diagnostics |
+| `planning_search/` | Modular search/objectives, frozen exploratory grid and synthetic component tests |
 | `src/adapters/`, `src/eval/` | Project model adapters and episode execution interfaces |
 | `reproduction_prepare/` | Historical GPU training/export launchers with external prerequisites |
 | `scripts/` | Supported CPU table, raw-bank, figure and release-validation workflow |
@@ -115,6 +115,6 @@ Full Stage C GPU orchestration is not bundled. MPPI, gradient search and robust 
 
 Upstream sources: [DINO-WM](https://github.com/gaoyuezhou/dino_wm), [LeWM](https://github.com/lucas-maes/le-wm), and [JEPA-WMs](https://github.com/facebookresearch/jepa-wms). Audited revisions and usage details are listed in [upstream sources](docs/upstream_sources.md).
 
-DINO-WM and LeWM upstream code use MIT licenses. JEPA-WMs uses CC BY-NC 4.0 with additional third-party notices. The two DINO reference extracts in `stage_c/original_*_source.py` retain their MIT attribution. Upstream repositories, model weights and full datasets are not vendored.
+DINO-WM and LeWM upstream code use MIT licenses. JEPA-WMs uses CC BY-NC 4.0 with additional third-party notices. The two DINO reference extracts in `planning_search/original_*_source.py` retain their MIT attribution. Upstream repositories, model weights and full datasets are not vendored.
 
 There is **no blanket MIT license** over this mixed-source release. Original project additions and generated analysis are provided for inspection with all rights reserved pending an explicit licensing decision; upstream-derived material retains its upstream terms. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md). Dataset and checkpoint access/licensing must be handled separately.

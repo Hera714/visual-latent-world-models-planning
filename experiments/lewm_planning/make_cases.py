@@ -24,7 +24,7 @@ def select_cases(lengths,offsets,excluded=(),seed=20261202):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--root',default=os.environ.get('PROJECT_ROOT'));a=p.parse_args()
     import h5py
-    root=Path(a.root);target=root/'week5_lewm/manifests';target.mkdir(exist_ok=True)
+    root=Path(a.root);target=root/'experiments/lewm_planning/manifests';target.mkdir(exist_ok=True)
     old=json.loads((root/'runs/reproduction/lewm/w4_pair_v1/analysis.json').read_text())
     excluded=[x['episode_id'] for x in old['cases']]
     with h5py.File(root/'lewm_storage/datasets/pusht_expert_train.h5') as f:

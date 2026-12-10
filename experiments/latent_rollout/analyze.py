@@ -28,7 +28,7 @@ def ci(values,groups):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--input',required=True);p.add_argument('--output',required=True);a=p.parse_args()
     base=Path(a.input);out=Path(a.output);out.mkdir(parents=True,exist_ok=True)
-    manifests={k:json.loads((ROOT/'data/manifests/w6'/(k+'.json')).read_text())['cases'] for k in ['probe_train','probe_dev','rollout_eval']}
+    manifests={k:json.loads((ROOT/'data/manifests/rollout_and_probes'/(k+'.json')).read_text())['cases'] for k in ['probe_train','probe_dev','rollout_eval']}
     metricrows=[];proberows=[];details=[]
     for backend in ['dino','lewm']:
         for model in ['official','trained']:

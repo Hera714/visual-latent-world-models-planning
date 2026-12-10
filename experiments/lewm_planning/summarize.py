@@ -3,7 +3,7 @@ import argparse,csv,json,math
 from pathlib import Path
 from collections import defaultdict
 import sys
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'week5_dino'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'experiments/dino_wm_planning'))
 from report import cluster_ci,quantile
 
 def main():

@@ -47,7 +47,7 @@ def main():
         ax.set(title=backend.upper(),xlabel='Corresponding forecast time (model steps)',ylabel='Native latent MSE',xticks=[1,3,5,10,20]);ax.legend(loc='upper left',fontsize=7);ax.set_ylim(top=ax.get_ylim()[1]*1.32)
     fig.suptitle('Free Rollout versus true-history one-step prediction',y=.98)
     save(fig,'02_teacher_vs_free','W6: 30 correlated windows / 10 source groups. Teacher values at H refer to separate one-step errors at that time.\nTeacher curves are not H-step teacher-forced accumulated errors; native scales differ across architectures.')
-    w7=read('w7_translated_layout');fig,ax=plt.subplots(figsize=(9,4.8));x=np.arange(3);width=.34
+    w7=read('translated_layout_evaluation');fig,ax=plt.subplots(figsize=(9,4.8));x=np.arange(3);width=.34
     scores=['model','real_latent_oracle','physical_oracle']
     for i,side in enumerate(['id','ood']):
         rr=[next(r for r in w7 if r['condition']==side and r['score']==s) for s in scores]
@@ -94,7 +94,7 @@ def main():
                 for b,r in zip(bars,rr):ax.text(b.get_x()+b.get_width()/2,b.get_height()+.4,f"{r['successes']}/{r['n']}",ha='center',fontsize=8)
             ax.set(xticks=x,xticklabels=labels,title=title);ax.tick_params(axis='x',labelrotation=15)
     axs[0].set_ylim(0,30);axs[0].legend(loc='upper right');fig.suptitle('Stage C: auxiliary changes did not improve held-out success',y=.98)
-    save(fig,'06_stage_c_ablation','16 development tasks / method; 16 viewed seed-held-out tasks / evaluated method. Frozen cov100; 25 controls once.\nDevelopment selected methods; no fresh independent confirmation. Position/angle gains cannot replace task success.')
+    save(fig,'06_planning_method_ablation','16 development tasks / method; 16 viewed seed-held-out tasks / evaluated method. Frozen cov100; 25 controls once.\nDevelopment selected methods; no fresh independent confirmation. Position/angle gains cannot replace task success.')
     pr=read('probe_selected_head');fig,axs=plt.subplots(1,2,figsize=(10,4.8));labels=['Train (48)','Validation (8)','Internal test (8)']
     for ax,key,threshold,title in zip(axs,['joint_position_error_px','block_angle_error_deg'],[10,10],['Joint position error (px)','Periodic angle error (degrees)']):
         rr=[next(r for r in pr if r['split']==s) for s in ['train','validation','internal_test']]

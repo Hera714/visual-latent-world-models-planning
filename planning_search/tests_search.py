@@ -1,6 +1,6 @@
 """CPU correctness checks; these are not model or scientific validation.
 
-Run: python -m unittest discover -s stage_c -p tests_search.py -v
+Run: python -m unittest discover -s planning_search -p tests_search.py -v
 """
 import unittest
 

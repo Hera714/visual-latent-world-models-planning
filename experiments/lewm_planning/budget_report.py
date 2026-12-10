@@ -2,7 +2,7 @@
 import os
 import argparse,csv,json,sys
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'week5_dino'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'experiments/dino_wm_planning'))
 from report import cluster_ci,quantile
 
 def save(path,rows):
@@ -11,7 +11,7 @@ def save(path,rows):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('directory');a=p.parse_args();root=Path(a.directory)
-    cfg=json.loads((Path(__file__).resolve().parents[1]/'configs/eval/lewm_budget.json').read_text())
+    cfg=json.loads((Path(__file__).resolve().parents[2]/'configs/eval/lewm_budget.json').read_text())
     data={}
     for budget in cfg['iterations']:
         rows=[]

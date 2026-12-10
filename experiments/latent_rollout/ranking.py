@@ -1,6 +1,7 @@
 """CPU-only diagnostic: native predicted/realized cost of chosen vs reachable actions."""
 import os
 import argparse,json,os,sys
+from pathlib import Path
 import numpy as np
 import torch
 from extract import ROOT,Dino,LeWM
@@ -11,9 +12,12 @@ def distance(s,g):
     return dict(position=p,angle_deg=ang*180/np.pi,success=bool(p<20 and ang<np.pi/9))
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--backend',choices=['dino','lewm'],required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--backend',choices=['dino','lewm'],required=True)
+    p.add_argument('--replay-root',type=Path,help='Existing replay root; backend subdirectory is appended')
+    p.add_argument('--output',type=Path,help='Diagnostic report directory')
+    a=p.parse_args()
     torch.set_num_threads(4)
-    replay=ROOT/'runs/week6_rollout/replay'/a.backend
+    replay=(a.replay_root or ROOT/'runs/week6_rollout/replay')/a.backend
     rows=json.loads((replay/'audit.json').read_text());pairs={}
     for r in rows:pairs.setdefault(r['case_id'],{})[r['model']]=r
     chosen=[];seen=set()
@@ -89,6 +93,8 @@ def main():
                 limitation='Post-hoc CPU diagnostic; only the first executed MPC block, no claim of exclusive full-episode cause or global CEM optimality. Native alpha=1 for DINO. Reference actions never supplied to the original planner.'))
             print(a.backend,label,r['case_id'],diagnosis,flush=True)
         del adapter
-    (ROOT/'reports/week6'/f'{a.backend}_ranking_diagnostic.json').write_text(json.dumps(result,indent=2))
+    out=a.output or ROOT/'reports/week6'
+    out.mkdir(parents=True,exist_ok=True)
+    (out/f'{a.backend}_ranking_diagnostic.json').write_text(json.dumps(result,indent=2))
 
 if __name__=='__main__':main()

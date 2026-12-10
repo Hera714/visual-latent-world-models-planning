@@ -96,7 +96,9 @@ def features(z):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--backend',choices=['dino','lewm'],required=True)
-    p.add_argument('--output',required=True);a=p.parse_args()
+    p.add_argument('--output',required=True)
+    p.add_argument('--input-cache',type=Path,default=ROOT/'runs/week6_rollout/inputs',help='Existing cached windows; historical default retained')
+    a=p.parse_args()
     out=Path(a.output);out.mkdir(parents=True,exist_ok=True)
     torch.manual_seed(42);torch.set_num_threads(1)
     for label in ['official','trained']:
@@ -112,12 +114,12 @@ def main():
         (dest/'provenance.json').write_text(json.dumps(metadata,indent=2))
         sums={};squares={};counts={}
         for role in ['probe_train','probe_dev','rollout_eval']:
-            manifest=json.loads((ROOT/'data/manifests/w6'/(role+'.json')).read_text())
+            manifest=json.loads((ROOT/'data/manifests/rollout_and_probes'/(role+'.json')).read_text())
             cases=manifest['cases']
             for i,c in enumerate(cases):
                 target=dest/(c['case_id']+'.npz')
                 # Recompute train statistics even when cached output exists.
-                with np.load(ROOT/'runs/week6_rollout/inputs'/(c['case_id']+'.npz')) as z:
+                with np.load(a.input_cache/(c['case_id']+'.npz')) as z:
                     with torch.inference_mode():
                         obs=adapter.obs(z);truth=adapter.encode(obs)
                         if role=='probe_train':

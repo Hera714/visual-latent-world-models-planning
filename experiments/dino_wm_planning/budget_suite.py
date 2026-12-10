@@ -10,7 +10,7 @@ import sys
 def main():
     p=argparse.ArgumentParser(); p.add_argument('--output',required=True)
     p.add_argument('--dry-run',action='store_true'); a=p.parse_args()
-    root=Path(__file__).resolve().parents[1]; here=root/'week5_dino'
+    root=Path(__file__).resolve().parents[2]; here=root/'experiments/dino_wm_planning'
     cfg=json.loads((root/'configs/eval/dino_w5_v2.json').read_text())
     base=json.loads((here/'manifests/validation.json').read_text())
     buckets=defaultdict(list)

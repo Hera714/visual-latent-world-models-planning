@@ -39,7 +39,11 @@ jobs:
               path = Path(entry["path"])
               assert path.stat().st_size == entry["bytes"], path
               assert hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"], path
-          print("Committed inventory hashes verified:", len(manifest["files"]))
+          migration = json.loads(Path("reports/path_rename_manifest.json").read_text())
+          for entry in migration["files"]:
+              if entry["sha256_after"] is not None:
+                  assert hashlib.sha256(Path(entry["new_path"]).read_bytes()).hexdigest() == entry["sha256_after"], entry["new_path"]
+          print("Committed inventory and migration hashes verified:", len(manifest["files"]))
           PY
 
       - name: Install CPU analysis dependencies

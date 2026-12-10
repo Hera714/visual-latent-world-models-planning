@@ -1,6 +1,6 @@
 """Freeze source-grouped probe partitions and outcome-independent long windows."""
 import os
-import hashlib, json, pickle, random, sys
+import argparse, hashlib, json, pickle, random, sys
 from pathlib import Path
 import numpy as np
 import torch
@@ -15,8 +15,13 @@ def digest(path):
     return h.hexdigest()
 
 def main():
-    target=ROOT/'data/manifests/w6';target.mkdir(parents=True,exist_ok=True)
-    cache=ROOT/'runs/week6_rollout/inputs';cache.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser()
+    p.add_argument('--manifest-dir',type=Path,default=ROOT/'data/manifests/rollout_and_probes')
+    p.add_argument('--input-cache',type=Path,default=ROOT/'runs/week6_rollout/inputs',help='Window cache; historical default retained')
+    p.add_argument('--audit-output',type=Path,default=ROOT/'runs/week6_rollout/preparation/data_audit.json')
+    a=p.parse_args()
+    target=a.manifest_dir;target.mkdir(parents=True,exist_ok=True)
+    cache=a.input_cache;cache.mkdir(parents=True,exist_ok=True)
     data={};groups={};lengths={}
     for split in ['train','val']:
         p=ROOT/'data/pusht_noise'/split
@@ -70,7 +75,8 @@ def main():
         selected={k:dict(windows=len(v),episodes=len(set(c['episode'] for c in v)),groups=len(set(c['group'] for c in v))) for k,v in manifests.items()},
         length_filter={str(h):{s:dict(eligible=sum(n>=(3+h)*5 for n in l),excluded=sum(n<(3+h)*5 for n in l)) for s,l in lengths.items()} for h in [1,5,10,20]},
         group_limit='Pose grouping is conservative for exact initial-pose replicas; it does not establish independent demonstration provenance.')
-    (ROOT/'runs/week6_rollout/preparation/data_audit.json').write_text(json.dumps(report,indent=2))
+    a.audit_output.parent.mkdir(parents=True,exist_ok=True)
+    a.audit_output.write_text(json.dumps(report,indent=2))
     print(json.dumps(report,indent=2),flush=True)
 
 if __name__=='__main__':main()

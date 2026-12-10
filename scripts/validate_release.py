@@ -77,8 +77,8 @@ def main():
     check('historical_counts', [(r['official_successes'], r['self_trained_successes']) for r in t2] == [(87, 76), (17, 1), (15, None)])
     t3 = json.loads((BASE / 'tables/TABLE_3_mechanisms.json').read_text())
     check('score_column_in_every_mechanism_row', all('score' in r for r in t3))
-    records = json.loads((BASE / 'data/stage_c_episode_records.json').read_text())
-    check('stage_c_248_records', len(records) == 248)
+    records = json.loads((BASE / 'data/planning_method_evaluations.json').read_text())
+    check('planning_method_248_records', len(records) == 248)
     for method in ['original', 'combo_action_planner', 'combo_objective_planner']:
         rows = [r for r in records if r['stage'] == 'independent' and r['method_id'] == method]
         check('heldout_0of16_' + method, len(rows) == 16 and sum(bool(r['success']) for r in rows) == 0)
@@ -89,8 +89,17 @@ def main():
     for name, key in [('TABLE_SOURCES.json', 'input_sha256'), ('FIGURE_SOURCES.json', 'csv_sha256')]:
         report = json.loads((BASE / 'reports' / name).read_text())
         check('source_hashes_' + name, all(sha(BASE / rel) == digest for rel, digest in report[key].items()))
+    # SOURCE_MANIFEST is immutable evidence of the initial release. A versioned
+    # migration maps its old paths/hashes to the current implementation, without
+    # presenting edited wrappers as the code that produced historical results.
+    migration = json.loads((BASE / 'reports/path_rename_manifest.json').read_text())
+    moved = {r['old_path']: r for r in migration['files']}
+    check('migration_paths_unique', len(moved) == len(migration['files']) and len({r['new_path'] for r in moved.values()}) == len(moved))
+    check('migration_regeneration_scope', all(not r.get('regenerated_by_cpu_workflow', False) or (r['new_path'].startswith('figures/') and r['new_path'].endswith(('.png', '.svg'))) for r in moved.values()))
+    check('migration_current_hashes', all((BASE / r['new_path']).is_file() and (r['sha256_after'] is None or r.get('regenerated_by_cpu_workflow', False) or sha(BASE / r['new_path']) == r['sha256_after']) for r in moved.values()))
+    check('frozen_assets_preserved', all(r['sha256_before'] == r['sha256_after'] for r in moved.values() if r['historical_frozen_asset']))
     source = json.loads((BASE / 'reports/SOURCE_MANIFEST.json').read_text())
-    check('selected_source_release_hashes', all(sha(BASE / r['path']) == r['release_sha256'] for r in source))
+    check('selected_source_release_hashes', all(r['path'] in moved and moved[r['path']]['sha256_before'] == r['release_sha256'] and sha(BASE / moved[r['path']]['new_path']) == moved[r['path']]['sha256_after'] for r in source))
     check('third_party_notices_retained', all((BASE / p).exists() for p in ['LICENSE', 'THIRD_PARTY_NOTICES.md', 'third_party/licenses/DINO-WM-MIT.txt', 'third_party/licenses/LeWM-MIT.txt', 'third_party/licenses/JEPA-WMs-CC-BY-NC-4.0.txt']))
     result = {'passed': all(checks.values()), 'checks': checks, 'verbatim_upstream_notice_links_refer_to_external_repository': upstream_notice_links, 'csv_views': view_count, 'file_count_before_validation_reports': len(files), 'bytes_before_validation_reports': sum(p.stat().st_size for p in files),
               'new_learned_model_calls': 0, 'new_simulator_calls': 0, 'gpu_workflows_executed': False,

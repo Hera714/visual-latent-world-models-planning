@@ -5,7 +5,7 @@ from pathlib import Path
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--output',required=True);p.add_argument('--dry-run',action='store_true');a=p.parse_args()
-    root=Path(__file__).resolve().parents[1];here=root/'week5_lewm'
+    root=Path(__file__).resolve().parents[2];here=root/'experiments/lewm_planning'
     cfg=json.loads((root/'configs/eval/lewm_budget.json').read_text())
     manifest=json.loads((here/'manifests/validation.json').read_text())
     manifest['cases']=manifest['cases'][:cfg['case_count']]

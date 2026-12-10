@@ -1,5 +1,6 @@
 """Pack reconstructed common task into LeWM HDF5; retain training normalizers."""
 import os
+import argparse
 import hashlib,json
 from pathlib import Path
 import numpy as np
@@ -7,11 +8,14 @@ import h5py
 ROOT=Path(os.environ['PROJECT_ROOT'])
 
 def main():
-    original=json.loads((ROOT/'week5_dino/manifests/smoke.json').read_text());target=ROOT/'data/common_smoke20_dino'
-    hdf=target/'lewm_common20.h5';manifest=ROOT/'week5_lewm/manifests/common_dino_smoke20.json'
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--reference-records',type=Path,default=ROOT/'runs/week5_dino/smoke_mpc3_v1/episodes.jsonl',help='Existing DINO reference episodes; historical default retained')
+    args=parser.parse_args()
+    original=json.loads((ROOT/'experiments/dino_wm_planning/manifests/smoke.json').read_text());target=ROOT/'data/common_smoke20_dino'
+    hdf=target/'lewm_common20.h5';manifest=ROOT/'experiments/lewm_planning/manifests/common_dino_smoke20.json'
     if hdf.exists() or manifest.exists():raise FileExistsError('Common data already exists; do not overwrite')
     cases=[];arrays={k:[] for k in ['pixels','state','proprio','action','episode_idx','step_idx']}
-    reference={x['case_id']:x for x in [json.loads(l) for l in (ROOT/'runs/week5_dino/smoke_mpc3_v1/episodes.jsonl').read_text().splitlines()] if x['model']=='official'}
+    reference={x['case_id']:x for x in [json.loads(l) for l in args.reference_records.read_text().splitlines()] if x['model']=='official'}
     for i,c in enumerate(original['cases']):
         with np.load(target/(c['case_id']+'.npz')) as data:
             state=data['state'].copy();state[0]=data['requested_initial_state']

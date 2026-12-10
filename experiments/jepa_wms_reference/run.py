@@ -25,11 +25,13 @@ def main():
     p=argparse.ArgumentParser(); p.add_argument('--split',choices=['smoke','validation','formal'],default='smoke')
     p.add_argument('--limit',type=int); p.add_argument('--output',required=True); p.add_argument('--prepare-only',action='store_true')
     p.add_argument('--resume',action='store_true')
+    p.add_argument('--manifest',type=Path,help='Explicit frozen task manifest; defaults to the DINO experiment split')
+    p.add_argument('--base-config',type=Path,default=ROOT/'runs/week3/jepa/image_only_eval.yaml',help='Existing native reference config; historical default retained')
     a=p.parse_args()
     if a.limit is not None and a.limit<1: p.error('limit must be positive')
-    manifest=json.loads((ROOT/'week5_dino/manifests'/f'{a.split}.json').read_text())
+    manifest=json.loads((a.manifest or ROOT/'experiments/dino_wm_planning/manifests'/f'{a.split}.json').read_text())
     cases=manifest['cases'][:a.limit] if a.limit else manifest['cases']
-    base=yaml.safe_load((ROOT/'runs/week3/jepa/image_only_eval.yaml').read_text())
+    base=yaml.safe_load(a.base_config.read_text())
     checkpoint=Path(base['model_kwargs']['checkpoint'])
     assert checkpoint.exists()
     heads=base['model_kwargs']['pretrain_kwargs']['heads_cfg']

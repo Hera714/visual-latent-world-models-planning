@@ -10,7 +10,7 @@ Upstream-derived material remains subject to its original license:
 - LeWM: MIT; see third_party/licenses/LeWM-MIT.txt.
 - JEPA-WMs: CC BY-NC 4.0 and third-party terms; see the included notices.
 
-The two stage_c/original_*_source.py reference extracts are from DINO-WM and
+The two planning_search/original_*_source.py reference extracts are from DINO-WM and
 retain its MIT copyright and permission notice. External repositories,
 weights and datasets are not included. Their terms must be checked separately.
 

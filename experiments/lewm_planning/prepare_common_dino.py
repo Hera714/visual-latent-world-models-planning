@@ -10,7 +10,7 @@ from env.pusht.pusht_wrapper import PushTWrapper
 from datasets.pusht_dset import ACTION_MEAN,ACTION_STD
 
 def main():
-    manifest=json.loads((ROOT/'week5_dino/manifests/smoke.json').read_text())
+    manifest=json.loads((ROOT/'experiments/dino_wm_planning/manifests/smoke.json').read_text())
     target=ROOT/'data/common_smoke20_dino';target.mkdir(exist_ok=True)
     states=torch.load(ROOT/'data/pusht_noise/val/states.pth',map_location='cpu').float()
     velocity=torch.load(ROOT/'data/pusht_noise/val/velocities.pth',map_location='cpu').float()

@@ -1,6 +1,6 @@
 """CPU-only synthetic checks; no checkpoint, simulator, dataset, GPU or CEM.
 
-Run: python -B -m unittest discover -s stage_c -p tests_objectives.py -v
+Run: python -B -m unittest discover -s planning_search -p tests_objectives.py -v
 """
 import importlib.util
 import math
@@ -23,7 +23,7 @@ class ObjectivesTests(unittest.TestCase):
     def setUpClass(cls):
         torch.set_num_threads(1)
         source = Path(__file__).with_name("original_objective_source.py")
-        spec = importlib.util.spec_from_file_location("stage_c_original_objective", source)
+        spec = importlib.util.spec_from_file_location("planning_search_original_objective", source)
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         cls.original = staticmethod(module.create_objective_fn)

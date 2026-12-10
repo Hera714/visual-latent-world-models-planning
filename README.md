@@ -91,15 +91,15 @@ python scripts/validate_release.py
 
 ## 仓库导航
 
-保留历史目录名称，以维持现有入口、导入关系与证据引用。
+当前入口按模型与功能组织；旧路径、迁移哈希及历史证据边界见[路径迁移说明](docs/path_migration.md)。历史协议中的 W4/W6/Stage C 标识保留。
 
 | 路径 | 职责 |
 |---|---|
-| `week5_dino/` | 历史 DINO 适配与有界 MPC 评估封装 |
-| `week5_lewm/` | LeWM 适配、原生 CEM 与公共任务评估封装 |
-| `week5_jepa/` | 官方 JEPA checkpoint 参考评估接口 |
-| `week6_rollout/` | 冻结窗口准备、原生特征提取及多步预测 / Probe 诊断 |
-| `stage_c/` | 模块化搜索与目标函数、冻结探索网格及合成组件测试 |
+| `experiments/dino_wm_planning/` | 历史 DINO 适配与有界 MPC 评估封装 |
+| `experiments/lewm_planning/` | LeWM 适配、原生 CEM 与公共任务评估封装 |
+| `experiments/jepa_wms_reference/` | 官方 JEPA checkpoint 参考评估接口 |
+| `experiments/latent_rollout/` | 冻结窗口准备、原生特征提取及多步预测 / Probe 诊断 |
+| `planning_search/` | 模块化搜索与目标函数、冻结探索网格及合成组件测试 |
 | `src/adapters/`、`src/eval/` | 项目模型适配器与 episode 执行接口 |
 | `reproduction_prepare/` | 依赖外部环境的历史 GPU 训练与导出入口 |
 | `scripts/` | 支持的 CPU 表格、原始候选池、绘图与发布验证流程 |
@@ -115,6 +115,6 @@ python scripts/validate_release.py
 
 上游来源：[DINO-WM](https://github.com/gaoyuezhou/dino_wm)、[LeWM](https://github.com/lucas-maes/le-wm)、[JEPA-WMs](https://github.com/facebookresearch/jepa-wms)。审计版本与使用方式见[上游来源](docs/upstream_sources.md)。
 
-DINO-WM 与 LeWM 上游代码使用 MIT。JEPA-WMs 使用 CC BY-NC 4.0，并包含额外第三方声明。`stage_c/original_*_source.py` 中的两份 DINO 参考摘录保留 MIT 归属。仓库未内置上游完整代码仓库、模型权重及全量数据集。
+DINO-WM 与 LeWM 上游代码使用 MIT。JEPA-WMs 使用 CC BY-NC 4.0，并包含额外第三方声明。`planning_search/original_*_source.py` 中的两份 DINO 参考摘录保留 MIT 归属。仓库未内置上游完整代码仓库、模型权重及全量数据集。
 
 本混合来源发布**不适用整仓库 MIT 许可**。原创项目增补与生成分析暂以保留全部权利的方式供审查，等待明确许可决定；上游衍生材料继续遵循其上游条款。见 [LICENSE](LICENSE) 与[第三方声明](THIRD_PARTY_NOTICES.md)。数据集和 checkpoint 的访问与许可需单独处理。

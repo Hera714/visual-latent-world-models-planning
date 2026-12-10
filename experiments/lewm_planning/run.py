@@ -11,7 +11,7 @@ os.environ.setdefault('STABLEWM_HOME',str(ROOT/'lewm_storage'))
 os.environ.setdefault('MUJOCO_GL','egl')
 os.environ.setdefault('OMP_NUM_THREADS','1')
 sys.path.insert(0,str(ROOT/'external/le-wm'))
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 
 def sha(path):
     h=hashlib.sha256()

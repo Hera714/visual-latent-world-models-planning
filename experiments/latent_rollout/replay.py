@@ -7,7 +7,10 @@ ROOT=Path(os.environ['PROJECT_ROOT'])
 os.environ.setdefault('SDL_VIDEODRIVER','dummy');os.environ.setdefault('MUJOCO_GL','egl')
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--backend',choices=['dino','lewm'],required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--backend',choices=['dino','lewm'],required=True)
+    p.add_argument('--source',type=Path,help='Existing historical run directory containing episodes.jsonl')
+    p.add_argument('--output',type=Path,help='Replay output root; backend subdirectory is appended')
+    a=p.parse_args()
     if a.backend=='dino':
         sys.path.insert(0,str(ROOT/'external/dino_wm'))
         from env.pusht.pusht_wrapper import PushTWrapper
@@ -18,8 +21,9 @@ def main():
         env=gym.make('swm/PushT-v1',render_mode='rgb_array').unwrapped
         source=ROOT/'runs/week5_lewm/common_smoke20_v1'
         h5=h5py.File(ROOT/'data/common_smoke20_dino/lewm_common20.h5')
+    source=a.source or source
     rows=[json.loads(x) for x in (source/'episodes.jsonl').read_text().splitlines()]
-    out=ROOT/'runs/week6_rollout/replay'/a.backend;out.mkdir(parents=True,exist_ok=True)
+    out=(a.output or ROOT/'runs/week6_rollout/replay')/a.backend;out.mkdir(parents=True,exist_ok=True)
     results=[]
     try:
         for i,row in enumerate(rows):
