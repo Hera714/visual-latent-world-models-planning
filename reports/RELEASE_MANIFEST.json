@@ -6,6 +6,11 @@
       "sha256": "84c33864c60a1c835b6f411f60998648a264f4d06f4c0294855401bc95161f31"
     },
     {
+      "path": ".github/workflows/cpu-reproduction.yml",
+      "bytes": 3635,
+      "sha256": "bf7395813627fb2b3a044a2892d4e258e9558b747958a64663f3c5ae520dee12"
+    },
+    {
       "path": ".gitignore",
       "bytes": 195,
       "sha256": "94c94476d4dcc7eb05cc614b5328c759a0f6f2836bad2ee270dba36443853ef8"
@@ -241,6 +246,16 @@
       "sha256": "9d6cac41498112b82ca1118d708262d81474a82dcc8ca12e0f73db86cb799403"
     },
     {
+      "path": "docs/assets/pusht_val003_fixed_bank.png",
+      "bytes": 159429,
+      "sha256": "97ecd7d3ad86d39c16a83676ce79c4f119678d7459d1f9e32dcee8f05c722edf"
+    },
+    {
+      "path": "docs/assets/pusht_val003_provenance.json",
+      "bytes": 2246,
+      "sha256": "a0d20396a2d6ecff8746f87780101d1f1f52f2d3b8591a6d34cab23ec9e1c81c"
+    },
+    {
       "path": "docs/experiment_protocol.md",
       "bytes": 4040,
       "sha256": "f432c1b811056d3004e97aa3759314476b9a950678f6b20da8ee48d28ab4e55e"
@@ -342,18 +357,18 @@
     },
     {
       "path": "README.en.md",
-      "bytes": 11072,
-      "sha256": "d7a2f81ba66f25d049d448fd749b334b99d6a4da61ef60753a0a1bdb04d7f834"
+      "bytes": 11914,
+      "sha256": "b1b2686efc881959a1db7536a2eb2d2a824f0c0f3888b4ab7e054a97d56af713"
     },
     {
       "path": "README.md",
-      "bytes": 9903,
-      "sha256": "c898241f2c571f0f4dfdc93db61bafc1ccfdce929e6f6f76dda8f160f316d2dd"
+      "bytes": 10653,
+      "sha256": "027701a66bf6271099c98117385c340e910094ad3fb364a6ca8694d1019b4f01"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 9903,
-      "sha256": "c898241f2c571f0f4dfdc93db61bafc1ccfdce929e6f6f76dda8f160f316d2dd"
+      "bytes": 10653,
+      "sha256": "027701a66bf6271099c98117385c340e910094ad3fb364a6ca8694d1019b4f01"
     },
     {
       "path": "reports/baselines/initial_release_manifest_915885e.json",
@@ -403,7 +418,7 @@
     {
       "path": "reports/VALIDATION.json",
       "bytes": 4120,
-      "sha256": "98d8dc043c2024b3a4c558640a21fa35c961a9fc05394ccded2343d810c1930e"
+      "sha256": "1df9976bc368909f0c79f72844e11caf0416a9ce86f60c9548deb2f552385e96"
     },
     {
       "path": "reproduction_prepare/dino_training.py",

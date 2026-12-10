@@ -8,6 +8,10 @@ DINO-WM 和 LeWM 是主要研究模型，JEPA-WMs 提供官方 checkpoint 参考
 
 仓库包含项目适配器、训练与评估封装、模块化搜索与目标函数、缓存测量及 CPU 分析。上游架构归原作者所有。项目标题描述研究方向；现有证据尚未证明通用规划能力或新的最优方法。
 
+![真实 Push-T 固定候选池：初态、执行中间观测、最终观测与目标](docs/assets/pusht_val003_fixed_bank.png)
+
+上图为 **DINO-WM 自训练 cov100 last checkpoint**（10,000 次更新）的历史 `W8_primary / val_003 / id` 案例。前三列是已保存的模拟器真实执行观测（t=0/5/25），末列是目标图像，均非模型预测 RGB。模型首选（上排，候选 42）失败；物理 Oracle（中排，候选 63）与已知参考动作（下排）成功。该图按最大物理 regret 挑选，用于说明漏选，不代表发生频率或可部署方法改进；未补造缺失中间帧。见[案例来源与哈希](docs/assets/pusht_val003_provenance.json)及[对应实验记录](data/ranking_metrics.json)。
+
 ## 主要技术工作
 
 ### A. 世界模型训练与适配（World Model Training and Adaptation）

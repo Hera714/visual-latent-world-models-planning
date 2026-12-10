@@ -1,0 +1,93 @@
+name: CPU reproduction
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      MPLBACKEND: Agg
+      CUDA_VISIBLE_DEVICES: ""
+    steps:
+      - name: Check out released evidence
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify committed inventory before regeneration
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+
+          manifest = json.loads(Path("reports/RELEASE_MANIFEST.json").read_text())
+          for entry in manifest["files"]:
+              path = Path(entry["path"])
+              assert path.stat().st_size == entry["bytes"], path
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"], path
+          print("Committed inventory hashes verified:", len(manifest["files"]))
+          PY
+
+      - name: Install CPU analysis dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Rebuild tables
+        run: python scripts/rebuild_tables.py
+
+      - name: Recompute fixed-bank diagnostics
+        run: python scripts/analyze_fixed_banks.py
+
+      - name: Rebuild seven figure families
+        run: python scripts/plot_figures.py
+
+      - name: Validate regenerated release
+        run: python scripts/validate_release.py
+
+      - name: Check scientific invariants and rendered figures
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          import matplotlib.image as image
+
+          bank = json.loads(Path("reports/FIXED_BANK_RECOMPUTED.json").read_text())
+          assert bank["pools"] == 80 and bank["candidates"] == 2560
+          assert bank["top1_success_counts"] == {"model": 13, "real_latent_oracle": 32, "physical_oracle": 42}
+          assert bank["successful_banks"] == 42
+          assert bank["banks_without_success"] == 38
+          assert bank["model_misses_in_successful_banks"] == 29
+          assert bank["new_model_calls"] == bank["new_simulator_calls"] == 0
+          assert bank["raw_sha256"] == hashlib.sha256(Path("data/raw/P0_COMPACT_RAW.npz").read_bytes()).hexdigest()
+          validation = json.loads(Path("reports/VALIDATION.json").read_text())
+          assert validation["passed"] and all(validation["checks"].values())
+          assert validation["csv_views"] == 31
+          assert validation["new_learned_model_calls"] == validation["new_simulator_calls"] == 0
+          assert validation["gpu_workflows_executed"] is False
+          pngs = {p.stem: p for p in Path("figures").glob("*.png")}
+          svgs = {p.stem: p for p in Path("figures").glob("*.svg")}
+          assert len(pngs) == 7 and pngs.keys() == svgs.keys()
+          for stem, path in pngs.items():
+              pixels = image.imread(path)
+              assert pixels.shape[0] > 100 and pixels.shape[1] > 100, path
+              root = ET.parse(svgs[stem]).getroot()
+              assert root.tag.endswith("svg") and len(root) > 0, svgs[stem]
+          # Rebuilt image bytes may vary with fonts, Matplotlib and SVG metadata.
+          # Source hashes and scientific values are checked by the release validator.
+          print("PASS: 80 pools / 2560 candidates; Top-1 13/32/42; 38 uncovered; 29 missed; seven PNG/SVG families")
+          PY

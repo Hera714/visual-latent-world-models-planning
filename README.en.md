@@ -8,6 +8,10 @@ DINO-WM and LeWM are the main study models; JEPA-WMs supplies an official-checkp
 
 The repository includes project adapters, instrumented training/evaluation wrappers, modular search and objective components, cached measurements, and CPU analysis. Upstream architectures are credited to their authors. The title names the research direction; the evidence does not establish generalizable planning or a new state-of-the-art method.
 
+![Actual Push-T fixed-bank observations: initial, intermediate, final and goal](docs/assets/pusht_val003_fixed_bank.png)
+
+Historical `W8_primary / val_003 / id` example using the **self-trained DINO-WM cov100 last checkpoint** (10,000 updates). The first three columns contain saved actual simulator execution observations at t=0/5/25; the last column is the goal. These are not predicted RGB frames. Model Top-1 (top row, candidate 42) fails; the privileged Physical Oracle (middle, candidate 63) and known reference actions (bottom) succeed. Selected for maximum physical regret, this illustrates a scoring miss rather than its frequency or a deployable improvement. Missing intermediate frames were not fabricated. See [provenance and hashes](docs/assets/pusht_val003_provenance.json) and [experiment records](data/ranking_metrics.json).
+
 ## Key highlights
 
 ### A. World Model Training and Adaptation

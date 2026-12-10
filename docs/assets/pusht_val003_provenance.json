@@ -1,0 +1,27 @@
+{
+  "image": "docs/assets/pusht_val003_fixed_bank.png",
+  "image_sha256": "97ecd7d3ad86d39c16a83676ce79c4f119678d7459d1f9e32dcee8f05c722edf",
+  "source": "archive://project/final_project/evidence/stage_d/example_W8_primary.png",
+  "copied_without_pixel_changes": true,
+  "generator": "archive://project/final_project/evidence/stage_d/analyze_p0.py",
+  "generator_sha256": "575878773cc64ea4008b56a80c40ec48758705a5fa73dd93a87a4ff80fc26438",
+  "selection_record": "archive://project/final_project/evidence/stage_d/REPRESENTATIVE_SELECTION.json",
+  "selection_record_sha256": "f2152287c17cf302849e78d2d4f927f47b5b67d9ad1f10693ddfc87e236fd0bd",
+  "dataset": "W8_primary",
+  "case_id": "val_003",
+  "condition": "id",
+  "checkpoint": "DINO-WM self-trained cov100 last, 10000 optimizer updates",
+  "checkpoint_sha256": "17194fe5a911112ecdac4ce236441204eff9263f1914db3c7c42bf52e2b22c67",
+  "frames": [0, 5, 25],
+  "rows": [
+    {"label": "Model top-1", "candidate_index": 42, "physical_success": false, "semantics": "Saved actual simulator execution observations, not predicted RGB"},
+    {"label": "Physical oracle", "candidate_index": 63, "physical_success": true, "semantics": "Saved actual simulator execution observations; selected with privileged physical outcomes"},
+    {"label": "Known reference", "historical_truth_array_index": 65, "physical_success": true, "semantics": "Saved actual reference-action replay observations; not an online planning method"}
+  ],
+  "last_column": "Goal observation, repeated per row",
+  "local_cross_checks": ["data/ranking_metrics.json", "data/candidate_ranking.json", "data/raw/pool_manifest.json", "data/raw/P0_COMPACT_RAW.npz"],
+  "task_sha256": "32c88f06c0a84fda87f1f7f544907516b9ded40f976b8400bbd852b70c301ec0",
+  "truth_sha256": "2b5759e98885cda5e34812d80fc0b71aa9d9e7fe67619d8a4a89832d465615ef",
+  "selection": "Deterministically selected maximum physical-regret scoring miss within W8_primary; illustrative, not a random or representative success-rate sample",
+  "scope": "Historical simulator-assisted posterior candidate bank; not model-only closed-loop evaluation. No t=10/15/20 images are stored. No new training, model inference, rendering or simulator execution was performed for this release."
+}
