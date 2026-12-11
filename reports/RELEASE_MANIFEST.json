@@ -267,8 +267,8 @@
     },
     {
       "path": "docs/path_migration.md",
-      "bytes": 7056,
-      "sha256": "e070bf71524cc85c6d8fd8536acdba7b5d579069c797a9887b86b65cb520b0d0"
+      "bytes": 7075,
+      "sha256": "c1eb816349913cb5d1c5ed34ad564577e2b9c76a882ae3a9b941dfbfeb2c4e50"
     },
     {
       "path": "docs/reproduction.md",
@@ -482,13 +482,13 @@
     },
     {
       "path": "figures/04_oracle_ranking.png",
-      "bytes": 72843,
-      "sha256": "d0145bc73f95b76218134998a0bcba2ed66f58f84e6b3ea42dbfe704ae2a71f2"
+      "bytes": 73303,
+      "sha256": "162c09e70f4934116bc8478cd59b868d67959af48a63d2373deb7aff68d38a7f"
     },
     {
       "path": "figures/04_oracle_ranking.svg",
-      "bytes": 30340,
-      "sha256": "6f98db6f4b1ce85e1ff7f424ba0d4203bd9c0090f60e750d4208fbf95e1f0cc9"
+      "bytes": 30274,
+      "sha256": "ca4ddcd12a355b62b37ea0931212b9d119acc357ef74000ef7a183eb20cac2bb"
     },
     {
       "path": "figures/05_predicted_vs_physical.png",
@@ -618,7 +618,7 @@
     {
       "path": "reports/path_rename_manifest.json",
       "bytes": 70152,
-      "sha256": "2b00c444d6995898de2a19323c276ebe34fe585b0cf9db836ff955ba3b2d5395"
+      "sha256": "2e0438d7b927f40e01a8712ec13a7afcd0bea26a572dbca41d64a5c91f20b10f"
     },
     {
       "path": "reports/README_REFRESH_VALIDATION.json",
@@ -648,7 +648,7 @@
     {
       "path": "reports/VALIDATION.json",
       "bytes": 4309,
-      "sha256": "9ed5a4e62bff5cf867bcd9c720d9e28cad643bb62f42477585dd4dcc0b8c84f4"
+      "sha256": "80eca4d539918c26aa4f989624e176765b76b45d9a9c9eb045b39bee95bc3fe1"
     },
     {
       "path": "reproduction_prepare/dino_training.py",
@@ -692,8 +692,8 @@
     },
     {
       "path": "scripts/plot_figures.py",
-      "bytes": 10747,
-      "sha256": "6f85e17aaa382e6a2f6e27685c9b62a1ac4c6b84b60cb036bc57b6d3eb285590"
+      "bytes": 10749,
+      "sha256": "903ce80ab44271484146cd3d6f26d86e1b0fc93721f9c10a0ccb8bbe60c59f4a"
     },
     {
       "path": "scripts/rebuild_tables.py",

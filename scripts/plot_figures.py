@@ -60,7 +60,7 @@ def main():
     agg=read('ranking_aggregate');fig,ax=plt.subplots(figsize=(9,4.8));scores=['model','real_latent_oracle','physical_oracle'];rr=[]
     for s in scores:rr.append(next(r for r in agg if (r['dataset'],r['condition'],r['score'],r['metric'])==('all','all',s,'top1_success')))
     y=np.array([float(r['estimate']) for r in rr])*100
-    bars=ax.bar(range(3),y,color='#74a9c5',edgecolor='#929292',linewidth=.7)
+    bars=ax.bar(range(3),y,facecolor='none',edgecolor='#74a9c5',linewidth=1.0)
     for bar,hatch in zip(bars,['/','.','x']):bar.set_hatch(hatch)
     ax.errorbar(range(3),y,yerr=np.array([[y[i]-100*float(r['ci95_low']) for i,r in enumerate(rr)],[100*float(r['ci95_high'])-y[i] for i,r in enumerate(rr)]]),fmt='none',color='#333333',capsize=4)
     for i,n in enumerate([13,32,42]):ax.text(i,100*float(rr[i]['ci95_high'])+2.0,f'{n}/80',ha='center')
