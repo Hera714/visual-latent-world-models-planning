@@ -443,17 +443,17 @@
       "old_path": "docs/assets/pusht_val003_fixed_bank.png",
       "new_path": "docs/assets/pusht_val003_fixed_bank.png",
       "sha256_before": "97ecd7d3ad86d39c16a83676ce79c4f119678d7459d1f9e32dcee8f05c722edf",
-      "sha256_after": "97ecd7d3ad86d39c16a83676ce79c4f119678d7459d1f9e32dcee8f05c722edf",
-      "historical_frozen_asset": true,
-      "treatment": "unchanged"
+      "sha256_after": "8bf75dea25cd67c69d0fd28a2c1b74a1ad6e84072120bc47061bce91b3300eb6",
+      "historical_frozen_asset": false,
+      "treatment": "post_migration_presentation_edit; subtitle removal only, historical source identity retained"
     },
     {
       "old_path": "docs/assets/pusht_val003_provenance.json",
       "new_path": "docs/assets/pusht_val003_provenance.json",
       "sha256_before": "a0d20396a2d6ecff8746f87780101d1f1f52f2d3b8591a6d34cab23ec9e1c81c",
-      "sha256_after": "a0d20396a2d6ecff8746f87780101d1f1f52f2d3b8591a6d34cab23ec9e1c81c",
-      "historical_frozen_asset": true,
-      "treatment": "unchanged"
+      "sha256_after": "a4d8631a92e3a7defd1b21ba0ae73d1b48969687dfbebf24299d57b996a6d4d5",
+      "historical_frozen_asset": false,
+      "treatment": "post_migration_presentation_edit; subtitle removal only, historical source identity retained"
     },
     {
       "old_path": "docs/experiment_protocol.md",

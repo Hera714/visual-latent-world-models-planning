@@ -247,13 +247,13 @@
     },
     {
       "path": "docs/assets/pusht_val003_fixed_bank.png",
-      "bytes": 159429,
-      "sha256": "97ecd7d3ad86d39c16a83676ce79c4f119678d7459d1f9e32dcee8f05c722edf"
+      "bytes": 137626,
+      "sha256": "8bf75dea25cd67c69d0fd28a2c1b74a1ad6e84072120bc47061bce91b3300eb6"
     },
     {
       "path": "docs/assets/pusht_val003_provenance.json",
-      "bytes": 2246,
-      "sha256": "a0d20396a2d6ecff8746f87780101d1f1f52f2d3b8591a6d34cab23ec9e1c81c"
+      "bytes": 2740,
+      "sha256": "a4d8631a92e3a7defd1b21ba0ae73d1b48969687dfbebf24299d57b996a6d4d5"
     },
     {
       "path": "docs/experiment_protocol.md",
@@ -617,8 +617,8 @@
     },
     {
       "path": "reports/path_rename_manifest.json",
-      "bytes": 70170,
-      "sha256": "d9beb7aaad142aae75aa873dbcbf905c2a9f4fea4c97b508e04069496b102912"
+      "bytes": 70338,
+      "sha256": "fb6ce95ee361f6e7c1d9b0ae880eb2cb65f38c3d22074b74dab8c095a241107f"
     },
     {
       "path": "reports/README_REFRESH_VALIDATION.json",
@@ -648,7 +648,7 @@
     {
       "path": "reports/VALIDATION.json",
       "bytes": 4309,
-      "sha256": "589c1866a582191c4186158e28e58b5093b0f13bc19a8270b9317da310f36a15"
+      "sha256": "7c64df60333db53e555ce9a45bf41ea5c984bb902a93d820787a5e1cd31f77ce"
     },
     {
       "path": "reproduction_prepare/dino_training.py",
