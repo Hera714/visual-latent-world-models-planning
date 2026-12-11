@@ -60,10 +60,17 @@ def main():
     agg=read('ranking_aggregate');fig,ax=plt.subplots(figsize=(9,4.8));scores=['model','real_latent_oracle','physical_oracle'];rr=[]
     for s in scores:rr.append(next(r for r in agg if (r['dataset'],r['condition'],r['score'],r['metric'])==('all','all',s,'top1_success')))
     y=np.array([float(r['estimate']) for r in rr])*100
-    ax.bar(range(3),y,color=COLORS[:3]);ax.errorbar(range(3),y,yerr=np.array([[y[i]-100*float(r['ci95_low']) for i,r in enumerate(rr)],[100*float(r['ci95_high'])-y[i] for i,r in enumerate(rr)]]),fmt='none',color='#333333',capsize=4)
+    bars=ax.bar(range(3),y,color='#74a9c5',edgecolor='#929292',linewidth=.7)
+    for bar,hatch in zip(bars,['/','.','x']):bar.set_hatch(hatch)
+    ax.errorbar(range(3),y,yerr=np.array([[y[i]-100*float(r['ci95_low']) for i,r in enumerate(rr)],[100*float(r['ci95_high'])-y[i] for i,r in enumerate(rr)]]),fmt='none',color='#333333',capsize=4)
     for i,n in enumerate([13,32,42]):ax.text(i,100*float(rr[i]['ci95_high'])+2.0,f'{n}/80',ha='center')
     ax.set(xticks=range(3),xticklabels=['Model Top-1','Real Latent Oracle','Physical Oracle'],ylabel='Success (%)',ylim=(0,75),title='Prediction and goal-metric gaps in the same fixed banks')
-    save(fig,'04_oracle_ranking','80 pools x 32 candidates = 2,560; 40 proxy source groups. CI copied from archived source-stratified bootstrap.\n38 pools lack a successful candidate; model misses 29 of 42 successful pools. Oracles are diagnostic, not methods.')
+    fig.tight_layout(pad=.35)
+    for ext in ['png','svg']:
+        output=BASE/'figures'/f'04_oracle_ranking.{ext}'
+        fig.savefig(output,dpi=210,bbox_inches='tight',pad_inches=.02)
+        if ext=='svg':output.write_text('\n'.join(line.rstrip() for line in output.read_text(encoding='utf-8').splitlines())+'\n',encoding='utf-8')
+    plt.close(fig)
     c=read('candidate_ranking');fig,axs=plt.subplots(1,2,figsize=(11,4.8));buckets=defaultdict(list)
     for r in c:buckets[(r['dataset'],r['case_id'],r['condition'])].append(r)
     for side,color in [('id',COLORS[0]),('ood',COLORS[1])]:
