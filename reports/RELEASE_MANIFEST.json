@@ -567,13 +567,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 10836,
-      "sha256": "25433c2da149a0b7a2c1c6d5748ef1f8e375bdf962047e30a07114fa8d140d15"
+      "bytes": 10608,
+      "sha256": "c5ff430f11b6ef34f71745ea4196ac3dcf11f3b449315c9b29eb90c64ffea0c6"
     },
     {
       "path": "README.zh-CN.md",
-      "bytes": 10836,
-      "sha256": "25433c2da149a0b7a2c1c6d5748ef1f8e375bdf962047e30a07114fa8d140d15"
+      "bytes": 10608,
+      "sha256": "c5ff430f11b6ef34f71745ea4196ac3dcf11f3b449315c9b29eb90c64ffea0c6"
     },
     {
       "path": "reports/baselines/initial_release_manifest_915885e.json",
@@ -617,8 +617,8 @@
     },
     {
       "path": "reports/path_rename_manifest.json",
-      "bytes": 70152,
-      "sha256": "2e0438d7b927f40e01a8712ec13a7afcd0bea26a572dbca41d64a5c91f20b10f"
+      "bytes": 70170,
+      "sha256": "d9beb7aaad142aae75aa873dbcbf905c2a9f4fea4c97b508e04069496b102912"
     },
     {
       "path": "reports/README_REFRESH_VALIDATION.json",
@@ -648,7 +648,7 @@
     {
       "path": "reports/VALIDATION.json",
       "bytes": 4309,
-      "sha256": "80eca4d539918c26aa4f989624e176765b76b45d9a9c9eb045b39bee95bc3fe1"
+      "sha256": "589c1866a582191c4186158e28e58b5093b0f13bc19a8270b9317da310f36a15"
     },
     {
       "path": "reproduction_prepare/dino_training.py",
